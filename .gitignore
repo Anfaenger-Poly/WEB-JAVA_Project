@@ -3,9 +3,20 @@ build/
 bin/
 *.class
 
-# draw.io 자동 백업
+*.war
+
+# Eclipse 워크스페이스·로컬 서버 설정
+.metadata/
+Servers/
+
+# draw.io 자동 백업, Office 잠금 파일
 *.bkp
 .$*
+~$*
+
+# 로컬 환경 변수·비밀 값, DB 덤프
+.env
+*.dmp
 
 # OS
 Thumbs.db
