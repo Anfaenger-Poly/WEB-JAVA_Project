@@ -1,0 +1,153 @@
+erDiagram
+    %% Wortschatz ERD (Oracle) - 기준: Wortschatz/sql/01_schema.sql
+    %% PK = 기본키, FK = 외래키, UK = 유니크. 컬럼 설명의 NULL = NULL 허용.
+
+    member ||--o{ wordbook      : "소유 (CASCADE)"
+    member ||--o{ test          : "응시 (CASCADE)"
+    member ||--o{ inquiry       : "단어 추가 문의 (CASCADE)"
+    member ||--o{ pwd_inquiry   : "비밀번호 문의 (CASCADE)"
+    wordbook ||--o{ wordbook_word : "항목 (CASCADE)"
+    word ||--o{ wordbook_word   : "수록 (CASCADE)"
+    wordbook |o--o{ test        : "시험 대상 (SET NULL)"
+    test ||--o{ test_question   : "문항 (CASCADE)"
+    wordbook_word ||--o{ wrong_word : "오답 (CASCADE)"
+    word |o--o{ inquiry         : "처리 결과 단어 (SET NULL)"
+
+    member {
+        NUMBER member_no PK
+        VARCHAR2(30) id UK
+        VARCHAR2(200) password_hash
+        VARCHAR2(50) name
+        VARCHAR2(100) email
+        NUMBER(2) sec_question "NULL"
+        VARCHAR2(200) sec_answer_hash "NULL"
+        VARCHAR2(10) role "USER or ADMIN, default USER"
+        NUMBER identity_ver "본인확인 정보 버전, default 1"
+        NUMBER cred_ver "자격증명 버전, default 1"
+        NUMBER session_ver "세션 버전, default 1"
+        VARCHAR2(200) temp_pwd_hash "NULL, 임시 비밀번호"
+        TIMESTAMP temp_pwd_expire "NULL"
+        NUMBER temp_issue_no "NULL"
+        DATE reg_date
+    }
+
+    word {
+        NUMBER word_no PK
+        VARCHAR2(100) word UK "UK(word, pos)"
+        VARCHAR2(20) pos UK "명사 동사 형용사 부사 기타 미지정"
+        VARCHAR2(500) meaning
+        VARCHAR2(300) grammar "NULL"
+        VARCHAR2(1000) example "NULL"
+        DATE reg_date
+    }
+
+    wordbook {
+        NUMBER book_no PK
+        NUMBER member_no FK "UK(member_no, LOWER(name))"
+        VARCHAR2(100) name
+        VARCHAR2(500) description "NULL"
+        CHAR(1) is_public "Y or N, default N"
+        TIMESTAMP public_at "NULL"
+        VARCHAR2(100) src_book_name "NULL, 가져온 원본 단어집"
+        VARCHAR2(30) src_owner_id "NULL, 가져온 원본 소유자"
+        DATE reg_date
+    }
+
+    wordbook_word {
+        NUMBER book_no PK, FK
+        NUMBER word_no PK, FK
+        DATE added_at
+    }
+
+    test {
+        NUMBER test_no PK
+        NUMBER member_no FK
+        NUMBER book_no FK "NULL, 단어집 삭제 시 SET NULL"
+        VARCHAR2(100) book_name "시험 당시 단어집 이름"
+        VARCHAR2(10) test_type "NORMAL or WRONG"
+        VARCHAR2(15) status "IN_PROGRESS SUBMITTED ENDED"
+        VARCHAR2(15) end_reason "NULL, EXPIRED REPLACED BOOK_DELETED"
+        NUMBER q_count
+        NUMBER correct_cnt "NULL"
+        TIMESTAMP start_at
+        TIMESTAMP submit_at "NULL"
+    }
+
+    test_question {
+        NUMBER test_no PK, FK
+        NUMBER q_no PK
+        NUMBER word_no "NULL, FK 없음 - 단어 삭제돼도 기록 보존"
+        VARCHAR2(10) direction "DE_TO_KO or KO_TO_DE"
+        VARCHAR2(500) question
+        VARCHAR2(500) choice1
+        VARCHAR2(500) choice2
+        VARCHAR2(500) choice3
+        VARCHAR2(500) choice4
+        NUMBER(1) answer_idx
+        NUMBER(1) selected_idx "NULL"
+        CHAR(1) is_correct "NULL"
+    }
+
+    wrong_word {
+        NUMBER book_no PK, FK "FK(book_no, word_no) -> wordbook_word"
+        NUMBER word_no PK, FK
+        NUMBER wrong_cnt "default 1"
+        DATE last_wrong_at
+    }
+
+    inquiry {
+        NUMBER inq_no PK
+        NUMBER member_no FK
+        VARCHAR2(100) word
+        VARCHAR2(20) pos "default 미지정"
+        VARCHAR2(500) meaning "NULL"
+        VARCHAR2(1000) reason "NULL"
+        VARCHAR2(15) status "RECEIVED PROCESSING DONE REJECTED"
+        VARCHAR2(1000) answer "NULL"
+        VARCHAR2(30) admin_id "NULL"
+        NUMBER word_no FK "NULL, 단어 삭제 시 SET NULL"
+        DATE reg_date
+        DATE processed_at "NULL"
+    }
+
+    pwd_inquiry {
+        NUMBER pinq_no PK
+        NUMBER member_no FK "진행 중 문의는 회원당 1건"
+        VARCHAR2(30) id
+        NUMBER identity_ver
+        NUMBER issue_no "NULL"
+        VARCHAR2(50) input_name
+        VARCHAR2(100) input_email
+        VARCHAR2(100) lookup_hash
+        VARCHAR2(15) status "RECEIVED PROCESSING DONE REJECTED"
+        VARCHAR2(1000) answer "NULL"
+        VARCHAR2(500) temp_pwd_enc "NULL, AES-GCM 암호문"
+        CHAR(1) temp_viewed "default N"
+        VARCHAR2(30) admin_id "NULL"
+        TIMESTAMP reg_date
+        TIMESTAMP processed_at "NULL"
+    }
+
+    audit_log {
+        NUMBER audit_no PK
+        TIMESTAMP log_at
+        VARCHAR2(30) admin_id
+        VARCHAR2(50) action
+        VARCHAR2(300) target "NULL"
+        VARCHAR2(500) result "NULL"
+    }
+
+    login_lock {
+        VARCHAR2(10) path PK "LOGIN LOOKUP SUBMIT"
+        VARCHAR2(30) id_key PK
+        NUMBER fail_cnt "default 0"
+        TIMESTAMP unlock_at "NULL"
+    }
+
+    source_limit {
+        VARCHAR2(10) path PK "FAIL SUBMIT"
+        VARCHAR2(50) ip PK
+        NUMBER cnt "default 0"
+        TIMESTAMP window_start
+        TIMESTAMP blocked_until "NULL"
+    }

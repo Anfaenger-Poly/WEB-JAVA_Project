@@ -1,0 +1,81 @@
+Wortschatz (독일어 단어장) - URI 정보
+컨텍스트 : /Wortschatz        JSP 위치 : /WEB-INF/jsp/...  (주소로 직접 열 수 없음)
+방식 : GET = 화면 조회 / POST = 상태 변경 (모든 POST 는 csrfToken 확인)
+권한 : 공개 = 비로그인 가능 / 회원 = 로그인 필요 / 관리자 = 관리자만
+
+기능ID  기능                    방식  URI                              Controller                                   JSP(VIEW)                       권한
+------  ----------------------  ----  -------------------------------  -------------------------------------------  ------------------------------  ------
+F-04    로그인폼                GET   /login.do                        ForwardController                            member/loginForm.jsp            공개
+F-04    로그인수행              POST  /loginProcess.do                 member.LoginProcessController                성공 : 내 단어집 / 실패 : 로그인폼  공개
+F-05    로그아웃                POST  /logout.do                       member.LogoutController                      -> /login.do                    회원
+F-03    회원가입폼              GET   /member/joinForm.do              ForwardController                            member/joinForm.jsp             공개
+F-03    회원가입                POST  /member/join.do                  member.JoinController                        -> /login.do                    공개
+F-06    내 정보 수정폼          GET   /member/editForm.do              member.EditFormController                    member/editForm.jsp             회원
+F-06    내 정보 수정            POST  /member/edit.do                  member.EditController                        -> /wordbook/myList.do          회원
+F-06    임시 비밀번호 변경폼    GET   /member/changePasswordForm.do    ForwardController                            member/changePasswordForm.jsp   회원
+F-06    임시 비밀번호 변경      POST  /member/changePassword.do        member.ChangePasswordController              -> /wordbook/myList.do          회원
+F-07    회원 탈퇴폼             GET   /member/withdrawForm.do          ForwardController                            member/withdrawForm.jsp         회원
+F-07    회원 탈퇴               POST  /member/withdraw.do              member.WithdrawController                    -> /login.do                    회원
+
+F-08    비밀번호 문의 화면      GET   /pwdInquiry/form.do              ForwardController                            pwdinquiry/form.jsp             공개
+F-08    비밀번호 문의 접수      POST  /pwdInquiry/submit.do            pwdinquiry.PwdInquirySubmitController        pwdinquiry/submitResult.jsp     공개
+F-08    비밀번호 문의 답변조회  POST  /pwdInquiry/lookup.do            pwdinquiry.PwdInquiryLookupController        pwdinquiry/lookupResult.jsp     공개
+F-08    임시 비밀번호 보기      POST  /pwdInquiry/view.do              pwdinquiry.PwdInquiryViewController          pwdinquiry/view.jsp             공개
+
+F-01    단어 목록·검색          GET   /word/list.do                    word.WordListController                      word/list.jsp                   회원
+F-02    단어 상세               GET   /word/detail.do?wordNo=          word.WordDetailController                    word/detail.jsp                 회원
+
+F-10    내 단어집 목록          GET   /wordbook/myList.do              wordbook.WordbookMyListController            wordbook/myList.jsp             회원
+F-09    단어집 만들기폼         GET   /wordbook/createForm.do          ForwardController                            wordbook/createForm.jsp         회원
+F-09    단어집 만들기           POST  /wordbook/create.do              wordbook.WordbookCreateController            -> /wordbook/detail.do          회원
+F-11    단어집 상세             GET   /wordbook/detail.do?bookNo=      wordbook.WordbookDetailController            wordbook/detail.jsp             회원
+F-11    단어집 수정폼           GET   /wordbook/editForm.do?bookNo=    wordbook.WordbookDetailController            wordbook/editForm.jsp           회원
+F-11    단어집 수정             POST  /wordbook/edit.do                wordbook.WordbookEditController              -> /wordbook/detail.do          회원
+F-11    단어집 삭제             POST  /wordbook/delete.do              wordbook.WordbookDeleteController            -> /wordbook/myList.do          회원
+F-12    단어 담기               POST  /wordbook/addWords.do            wordbook.WordbookAddWordsController          -> /wordbook/detail.do          회원
+F-13    단어 빼기               POST  /wordbook/removeWords.do         wordbook.WordbookRemoveWordsController       -> /wordbook/detail.do          회원
+F-14    공개 설정               POST  /wordbook/visibility.do          wordbook.WordbookVisibilityController        -> /wordbook/detail.do          회원
+F-15    공개 단어집 목록        GET   /wordbook/publicList.do          wordbook.WordbookPublicListController        wordbook/publicList.jsp         회원
+F-15    공개 단어집 열람        GET   /wordbook/publicDetail.do        wordbook.WordbookPublicDetailController      wordbook/publicDetail.jsp       회원
+F-16    공개 단어집 복사        POST  /wordbook/copy.do                wordbook.WordbookCopyController              -> /wordbook/detail.do          회원
+
+F-17    시험 시작 화면          GET   /test/startForm.do?bookNo=&type= test.TestStartFormController                 test/startForm.jsp              회원
+F-17    시험 시작               POST  /test/start.do                   test.TestStartController                     문항 부족 : test/startConfirm.jsp  회원
+F-18    시험 풀이               GET   /test/solve.do?testNo=           test.TestSolveController                     test/solve.jsp                  회원
+F-18    답 임시 저장            POST  /test/saveAnswer.do              test.TestSaveAnswerController                (OK/FAIL 텍스트)                회원
+F-19    제출·채점               POST  /test/submit.do                  test.TestSubmitController                    -> /test/result.do              회원
+F-19    채점 결과               GET   /test/result.do?testNo=          test.TestResultController                    test/result.jsp                 회원
+F-20    시험 기록               GET   /test/list.do                    test.TestListController                      test/list.jsp                   회원
+F-21    오답 목록               GET   /test/wrongList.do?bookNo=       test.WrongListController                     test/wrongList.jsp              회원
+F-21    오답 다시 풀기          GET   /test/startForm.do?type=WRONG    test.TestStartFormController                 test/startForm.jsp              회원
+
+F-23    내 문의 목록            GET   /inquiry/list.do                 inquiry.InquiryListController                inquiry/list.jsp                회원
+F-22    문의 등록폼             GET   /inquiry/writeForm.do            ForwardController                            inquiry/writeForm.jsp           회원
+F-22    문의 등록               POST  /inquiry/write.do                inquiry.InquiryWriteController               -> /inquiry/list.do             회원
+F-23    문의 상세               GET   /inquiry/detail.do?inqNo=        inquiry.InquiryDetailController              inquiry/detail.jsp              회원
+F-24    문의 취소               POST  /inquiry/cancel.do               inquiry.InquiryCancelController              -> /inquiry/list.do             회원
+
+F-26    회원 목록·검색          GET   /admin/member/list.do            admin.AdminMemberListController              admin/memberList.jsp            관리자
+F-27    회원 상세               GET   /admin/member/detail.do          admin.AdminMemberDetailController            admin/memberDetail.jsp          관리자
+F-25    회원 강제 탈퇴          POST  /admin/member/delete.do          admin.AdminMemberDeleteController            -> /admin/member/list.do        관리자
+F-28    비밀번호 문의 목록      GET   /admin/pwdInquiry/list.do        admin.AdminPwdInquiryListController          admin/pwdInquiryList.jsp        관리자
+F-28    비밀번호 문의 상세      GET   /admin/pwdInquiry/detail.do      admin.AdminPwdInquiryDetailController        admin/pwdInquiryDetail.jsp      관리자
+F-28    비밀번호 문의 처리      POST  /admin/pwdInquiry/process.do     admin.AdminPwdInquiryProcessController       -> 상세                          관리자
+F-29    단어 등록폼             GET   /admin/word/writeForm.do         ForwardController                            admin/wordForm.jsp              관리자
+F-29    단어 등록               POST  /admin/word/write.do             admin.AdminWordWriteController               -> /word/detail.do              관리자
+F-30    단어 수정폼             GET   /admin/word/editForm.do          admin.AdminWordEditFormController            admin/wordForm.jsp              관리자
+F-30    단어 수정               POST  /admin/word/edit.do              admin.AdminWordEditController                -> /word/detail.do              관리자
+F-31    단어 삭제               POST  /admin/word/delete.do            admin.AdminWordDeleteController              -> /word/list.do                관리자
+F-32    CSV 일괄 등록폼         GET   /admin/word/uploadForm.do        ForwardController                            admin/wordUpload.jsp            관리자
+F-32    CSV 일괄 등록           POST  /admin/word/upload.do            admin.AdminWordUploadController              admin/wordUpload.jsp            관리자
+F-33    단어 추가 문의 목록     GET   /admin/inquiry/list.do           admin.AdminInquiryListController             admin/inquiryList.jsp           관리자
+F-33    단어 추가 문의 상세     GET   /admin/inquiry/detail.do         admin.AdminInquiryDetailController           admin/inquiryDetail.jsp         관리자
+F-33    단어 추가 문의 처리     POST  /admin/inquiry/process.do        admin.AdminInquiryProcessController          -> 상세                          관리자
+
+
+패키지 구조 (수업 예제와 같은 계층)
+  kr.ac.kopo.framework     DispatcherServlet(*.do 입구), HandlerMapping(URI 표), AppContextListener(정리 작업)
+  kr.ac.kopo.controller    Controller 인터페이스, ForwardController, BaseController, 기능별 하위 패키지
+  kr.ac.kopo.<도메인>.vo / dao(인터페이스 + Impl) / service(인터페이스 + Impl)
+      member, word, wordbook, test, inquiry, pwdinquiry, common(감사기록·잠금 카운터 DAO)
+  kr.ac.kopo.util          ConnectionFactory, JDBCClose, TransactionManager, JdbcUtil, PasswordUtil, CryptoUtil ...

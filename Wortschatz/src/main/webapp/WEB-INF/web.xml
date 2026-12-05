@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<web-app xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="https://jakarta.ee/xml/ns/jakartaee" xsi:schemaLocation="https://jakarta.ee/xml/ns/jakartaee https://jakarta.ee/xml/ns/jakartaee/web-app_6_0.xsd" id="WebApp_ID" version="6.0">
+  <display-name>Wortschatz</display-name>
+
+  <!-- 참고 : 요청/응답 UTF-8 은 kr.ac.kopo.framework.EncodingFilter,
+       세션 쿠키 보안 설정은 kr.ac.kopo.framework.AppContextListener 에서 한다.
+       (Eclipse 의 web.xml 편집기가 request-character-encoding, cookie-config 같은
+        최신 태그를 읽지 못해 "Loading descriptor" 오류를 내기 때문) -->
+
+  <!-- include 로 끼워 넣는 header.jspf / footer.jspf 도 UTF-8 로 읽도록
+       (pageEncoding 은 그 지시어가 있는 파일에만 적용되어, 지정하지 않으면 .jspf 의 한글이 깨짐) -->
+  <jsp-config>
+    <jsp-property-group>
+      <url-pattern>*.jsp</url-pattern>
+      <url-pattern>*.jspf</url-pattern>
+      <page-encoding>UTF-8</page-encoding>
+    </jsp-property-group>
+  </jsp-config>
+
+  <welcome-file-list>
+    <welcome-file>index.jsp</welcome-file>
+  </welcome-file-list>
+
+  <session-config>
+    <session-timeout>30</session-timeout>
+  </session-config>
+
+  <error-page>
+    <error-code>403</error-code>
+    <location>/WEB-INF/jsp/common/httpError.jsp</location>
+  </error-page>
+  <error-page>
+    <error-code>405</error-code>
+    <location>/WEB-INF/jsp/common/httpError.jsp</location>
+  </error-page>
+  <error-page>
+    <error-code>404</error-code>
+    <location>/WEB-INF/jsp/common/httpError.jsp</location>
+  </error-page>
+  <error-page>
+    <error-code>500</error-code>
+    <location>/WEB-INF/jsp/common/httpError.jsp</location>
+  </error-page>
+</web-app>

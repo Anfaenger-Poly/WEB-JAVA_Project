@@ -1,0 +1,101 @@
+단어,품사,뜻,문법 정보,예문
+Wasser,명사,물,"das, (복수 없음)",Ich trinke jeden Tag viel Wasser.
+Brot,명사,빵,"das, -e",Ich esse Brot zum Frühstück.
+Haus,명사,집,"das, ¨-er",Das Haus hat einen großen Garten.
+Auto,명사,자동차,"das, -s",Mein Auto ist neu.
+Buch,명사,책,"das, ¨-er",Ich lese ein Buch.
+Mann,명사,남자,"der, ¨-er",Der Mann arbeitet im Büro.
+Frau,명사,"여자, 부인","die, -en",Die Frau kommt aus Korea.
+Kind,명사,아이,"das, -er",Das Kind spielt im Garten.
+Freund,명사,"친구, 남자친구","der, -e",Mein Freund heißt Paul.
+Familie,명사,가족,"die, -n",Meine Familie wohnt in Seoul.
+Mutter,명사,어머니,"die, ¨-",Meine Mutter kocht gern.
+Vater,명사,아버지,"der, ¨-",Mein Vater ist Lehrer.
+Bruder,명사,"형, 오빠, 남동생","der, ¨-",Ich habe einen Bruder.
+Schwester,명사,"누나, 언니, 여동생","die, -n",Meine Schwester ist zehn Jahre alt.
+Name,명사,이름,"der, -n",Wie ist dein Name?
+Stadt,명사,도시,"die, ¨-e",Berlin ist eine große Stadt.
+Land,명사,"나라, 시골","das, ¨-er",Korea ist ein schönes Land.
+Schule,명사,학교,"die, -n",Die Schule beginnt um acht Uhr.
+Lehrer,명사,선생님 (남),"der, -",Der Lehrer erklärt die Aufgabe.
+Arbeit,명사,"일, 직장","die, (복수 없음)",Meine Arbeit macht mir Spaß.
+Tag,명사,"날, 하루","der, -e",Heute ist ein schöner Tag.
+Woche,명사,주,"die, -n",Eine Woche hat sieben Tage.
+Jahr,명사,"해, 년, 살","das, -e",Ich lerne seit einem Jahr Deutsch.
+Zeit,명사,시간,"die, -en",Ich habe heute keine Zeit.
+Uhr,명사,"시계, 시","die, -en",Wie viel Uhr ist es?
+Geld,명사,돈,"das, (복수 없음)",Ich habe kein Geld dabei.
+Essen,명사,"음식, 식사","das, -",Das Essen schmeckt gut.
+Apfel,명사,사과,"der, ¨-",Der Apfel ist rot.
+Milch,명사,우유,"die, (복수 없음)",Ich trinke Milch am Morgen.
+Kaffee,명사,커피,"der, -s",Ich trinke gern Kaffee.
+Zimmer,명사,방,"das, -",Mein Zimmer ist klein.
+Tür,명사,문,"die, -en",Bitte mach die Tür zu.
+Fenster,명사,창문,"das, -",Das Fenster ist offen.
+Straße,명사,"길, 거리","die, -n",Die Straße ist lang.
+Bahnhof,명사,기차역,"der, ¨-e",Der Bahnhof ist nicht weit.
+Wetter,명사,날씨,"das, (복수 없음)",Das Wetter ist heute schön.
+Hund,명사,개,"der, -e",Der Hund schläft auf dem Sofa.
+Katze,명사,고양이,"die, -n",Die Katze trinkt Milch.
+Tasche,명사,가방,"die, -n",Meine Tasche ist schwer.
+Wohnung,명사,"집, 아파트","die, -en",Meine Wohnung hat zwei Zimmer.
+sein,동사,"이다, 있다","ist, war, ist gewesen",Ich bin Student.
+haben,동사,가지고 있다,"hat, hatte, hat gehabt",Wir haben ein Auto.
+gehen,동사,가다,"ging, ist gegangen",Ich gehe zur Schule.
+kommen,동사,오다,"kam, ist gekommen",Woher kommst du?
+machen,동사,"하다, 만들다","machte, hat gemacht",Was machst du am Wochenende?
+essen,동사,먹다,"isst, aß, hat gegessen",Wir essen um zwölf Uhr.
+trinken,동사,마시다,"trank, hat getrunken",Er trinkt einen Tee.
+wohnen,동사,살다,"wohnte, hat gewohnt",Ich wohne in Berlin.
+arbeiten,동사,일하다,"arbeitete, hat gearbeitet",Sie arbeitet bei einer Bank.
+lernen,동사,"배우다, 공부하다","lernte, hat gelernt",Ich lerne Deutsch.
+sprechen,동사,말하다,"spricht, sprach, hat gesprochen",Sprichst du Englisch?
+sehen,동사,보다,"sieht, sah, hat gesehen",Ich sehe einen Vogel.
+lesen,동사,읽다,"liest, las, hat gelesen",Er liest die Zeitung.
+schreiben,동사,쓰다,"schrieb, hat geschrieben",Ich schreibe eine E-Mail.
+spielen,동사,"놀다, 연주하다, 경기하다","spielte, hat gespielt",Die Kinder spielen Fußball.
+heißen,동사,이름이 ~이다,"hieß, hat geheißen",Wie heißt du?
+fahren,동사,"타고 가다, 운전하다","fährt, fuhr, ist gefahren",Ich fahre mit dem Bus.
+schlafen,동사,자다,"schläft, schlief, hat geschlafen",Das Baby schläft.
+kochen,동사,요리하다,"kochte, hat gekocht",Mein Vater kocht heute.
+brauchen,동사,필요하다,"brauchte, hat gebraucht",Ich brauche Hilfe.
+fragen,동사,묻다,"fragte, hat gefragt",Darf ich dich etwas fragen?
+antworten,동사,대답하다,"antwortete, hat geantwortet",Bitte antworte mir schnell.
+hören,동사,듣다,"hörte, hat gehört",Ich höre gern Musik.
+helfen,동사,돕다,"hilft, half, hat geholfen",Kannst du mir helfen?
+nehmen,동사,"가지다, 잡다, 타다","nimmt, nahm, hat genommen",Ich nehme den Bus.
+geben,동사,주다,"gibt, gab, hat gegeben",Gib mir bitte das Buch.
+finden,동사,"찾다, 발견하다, 생각하다","fand, hat gefunden",Ich finde meinen Schlüssel nicht.
+bleiben,동사,"머무르다, 남다","blieb, ist geblieben",Ich bleibe heute zu Hause.
+warten,동사,기다리다,"wartete, hat gewartet",Ich warte auf den Bus.
+öffnen,동사,열다,"öffnete, hat geöffnet",Bitte öffne das Fenster.
+mögen,동사,좋아하다,"mag, mochte, hat gemocht",Ich mag Schokolade.
+wollen,동사,원하다,"will, wollte, hat gewollt",Ich will Kaffee trinken.
+können,동사,"할 수 있다, 할 줄 알다","kann, konnte, hat gekonnt",Ich kann gut schwimmen.
+müssen,동사,해야 한다,"muss, musste, hat gemusst",Ich muss jetzt gehen.
+groß,형용사,"큰, 키가 큰","größer, am größten",Mein Bruder ist sehr groß.
+klein,형용사,"작은, 어린","kleiner, am kleinsten",Die Wohnung ist klein.
+neu,형용사,새로운,"neuer, am neuesten",Ich habe ein neues Handy.
+gut,형용사,좋은,"besser, am besten",Das Essen ist sehr gut.
+schlecht,형용사,"나쁜, 안 좋은","schlechter, am schlechtesten",Das Wetter ist schlecht.
+schön,형용사,"아름다운, 좋은","schöner, am schönsten",Die Blumen sind schön.
+jung,형용사,젊은,"jünger, am jüngsten",Meine Schwester ist noch jung.
+müde,형용사,피곤한,"müder, am müdesten",Ich bin heute sehr müde.
+kalt,형용사,"차가운, 추운","kälter, am kältesten",Im Winter ist es kalt.
+warm,형용사,"따뜻한, 더운","wärmer, am wärmsten",Das Wasser ist warm.
+schnell,형용사,빠른,"schneller, am schnellsten",Der Zug ist sehr schnell.
+teuer,형용사,비싼,"teurer, am teuersten",Das Auto ist zu teuer.
+heute,부사,오늘,,Heute habe ich frei.
+morgen,부사,내일,,Morgen fahre ich nach München.
+hier,부사,여기에,,Ich wohne hier.
+dort,부사,"저기에, 그곳에",,Dort ist die Bank.
+oft,부사,자주,,Ich gehe oft ins Kino.
+nie,부사,결코 ~ 않다,,Ich trinke nie Alkohol.
+jetzt,부사,지금,,Ich habe jetzt Pause.
+sehr,부사,매우,,Das Buch ist sehr interessant.
+und,기타,그리고,,Ich esse Brot und Käse.
+aber,기타,"하지만, 그러나",,"Ich bin müde, aber ich arbeite weiter."
+oder,기타,또는,,Trinkst du Tee oder Kaffee?
+nicht,기타,~ 않다 (부정),,Ich komme heute nicht.
+mit,기타,~와 함께,+ Dat.,Ich fahre mit dem Zug.
+für,기타,~을 위해,+ Akk.,Das Geschenk ist für dich.

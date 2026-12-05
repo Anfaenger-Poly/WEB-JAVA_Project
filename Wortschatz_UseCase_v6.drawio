@@ -1,0 +1,676 @@
+<mxfile host="Electron" agent="Mozilla/5.0" pages="2">
+  <diagram name="Page-1" id="wortschatz-uc-v6">
+    <mxGraphModel grid="1" page="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="1654" pageHeight="1370" background="#ffffff" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="sys" parent="1" style="rounded=0;whiteSpace=wrap;html=1;verticalAlign=top;fontStyle=1;fillColor=none;" value="독일어 단어장 웹서비스 (Wortschatz) - SRS/FRS v6 기준" vertex="1">
+          <mxGeometry height="1290" width="1190" x="170" y="-10" as="geometry" />
+        </mxCell>
+        <mxCell id="USER-001" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontSize=12;fillColor=#dae8fc;" value="UC-03 회원가입 (USER-001)" vertex="1">
+          <mxGeometry height="40" width="350" x="200" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="USER-006" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontSize=12;fillColor=#dae8fc;" value="UC-08 비밀번호 문의 (USER-006)" vertex="1">
+          <mxGeometry height="40" width="350" x="200" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="USER-002" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontSize=12;fillColor=#dae8fc;" value="UC-04 로그인 (USER-002)" vertex="1">
+          <mxGeometry height="40" width="350" x="200" y="170" as="geometry" />
+        </mxCell>
+        <mxCell id="USER-004" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontSize=12;fillColor=#dae8fc;" value="UC-06 회원 정보 수정 (USER-004)" vertex="1">
+          <mxGeometry height="40" width="350" x="200" y="220" as="geometry" />
+        </mxCell>
+        <mxCell id="USER-003" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontSize=12;fillColor=#dae8fc;" value="UC-05 로그아웃 (USER-003)" vertex="1">
+          <mxGeometry height="40" width="350" x="200" y="270" as="geometry" />
+        </mxCell>
+        <mxCell id="USER-005" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontSize=12;fillColor=#dae8fc;" value="UC-07 회원 탈퇴 (USER-005)" vertex="1">
+          <mxGeometry height="40" width="350" x="200" y="320" as="geometry" />
+        </mxCell>
+        <mxCell id="WORD-001" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontSize=12;fillColor=#fff2cc;" value="UC-01 단어 목록 조회·검색 (WORD-001)" vertex="1">
+          <mxGeometry height="40" width="350" x="200" y="370" as="geometry" />
+        </mxCell>
+        <mxCell id="WORD-002" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontSize=12;fillColor=#fff2cc;" value="UC-02 단어 상세 조회 (WORD-002)" vertex="1">
+          <mxGeometry height="40" width="350" x="200" y="420" as="geometry" />
+        </mxCell>
+        <mxCell id="BOOK-001" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontSize=12;fillColor=#d5e8d4;" value="UC-09 단어집 만들기 (BOOK-001)" vertex="1">
+          <mxGeometry height="40" width="350" x="200" y="470" as="geometry" />
+        </mxCell>
+        <mxCell id="BOOK-002" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontSize=12;fillColor=#d5e8d4;" value="UC-10 내 단어집 목록 조회 (BOOK-002)" vertex="1">
+          <mxGeometry height="40" width="350" x="200" y="520" as="geometry" />
+        </mxCell>
+        <mxCell id="BOOK-003" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontSize=12;fillColor=#d5e8d4;" value="UC-11 단어집 조회·수정·삭제 (BOOK-003)" vertex="1">
+          <mxGeometry height="40" width="350" x="200" y="570" as="geometry" />
+        </mxCell>
+        <mxCell id="BOOK-004" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontSize=12;fillColor=#d5e8d4;" value="UC-12 단어집에 단어 담기 (BOOK-004)" vertex="1">
+          <mxGeometry height="40" width="350" x="200" y="620" as="geometry" />
+        </mxCell>
+        <mxCell id="BOOK-005" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontSize=12;fillColor=#d5e8d4;" value="UC-13 단어집에서 단어 빼기 (BOOK-005)" vertex="1">
+          <mxGeometry height="40" width="350" x="200" y="670" as="geometry" />
+        </mxCell>
+        <mxCell id="BOOK-006" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontSize=12;fillColor=#d5e8d4;" value="UC-14 단어집 공개 설정 (BOOK-006)" vertex="1">
+          <mxGeometry height="40" width="350" x="200" y="720" as="geometry" />
+        </mxCell>
+        <mxCell id="BOOK-007" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontSize=12;fillColor=#d5e8d4;" value="UC-15 공개 단어집 목록·검색·열람 (BOOK-007)" vertex="1">
+          <mxGeometry height="40" width="350" x="200" y="770" as="geometry" />
+        </mxCell>
+        <mxCell id="BOOK-008" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontSize=12;fillColor=#d5e8d4;" value="UC-16 공개 단어집 복사 (BOOK-008)" vertex="1">
+          <mxGeometry height="40" width="350" x="200" y="820" as="geometry" />
+        </mxCell>
+        <mxCell id="TEST-001" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontSize=12;fillColor=#e1d5e7;" value="UC-17 시험 시작 (TEST-001)" vertex="1">
+          <mxGeometry height="40" width="350" x="200" y="870" as="geometry" />
+        </mxCell>
+        <mxCell id="TEST-002" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontSize=12;fillColor=#e1d5e7;" value="UC-18 시험 출제·풀이 (TEST-002)" vertex="1">
+          <mxGeometry height="40" width="350" x="200" y="920" as="geometry" />
+        </mxCell>
+        <mxCell id="TEST-003" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontSize=12;fillColor=#e1d5e7;" value="UC-19 제출·채점 (TEST-003)" vertex="1">
+          <mxGeometry height="40" width="350" x="200" y="970" as="geometry" />
+        </mxCell>
+        <mxCell id="TEST-005" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontSize=12;fillColor=#e1d5e7;" value="UC-21 오답 다시 풀기 (TEST-005)" vertex="1">
+          <mxGeometry height="40" width="350" x="200" y="1020" as="geometry" />
+        </mxCell>
+        <mxCell id="TEST-004" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontSize=12;fillColor=#e1d5e7;" value="UC-20 시험 기록 조회 (TEST-004)" vertex="1">
+          <mxGeometry height="40" width="350" x="200" y="1070" as="geometry" />
+        </mxCell>
+        <mxCell id="INQ-001" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontSize=12;fillColor=#ffe6cc;" value="UC-22 단어 추가 문의 등록 (INQ-001)" vertex="1">
+          <mxGeometry height="40" width="350" x="200" y="1120" as="geometry" />
+        </mxCell>
+        <mxCell id="INQ-002" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontSize=12;fillColor=#ffe6cc;" value="UC-23 내 문의 조회 (INQ-002)" vertex="1">
+          <mxGeometry height="40" width="350" x="200" y="1170" as="geometry" />
+        </mxCell>
+        <mxCell id="INQ-003" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontSize=12;fillColor=#ffe6cc;" value="UC-24 문의 취소 (INQ-003)" vertex="1">
+          <mxGeometry height="40" width="350" x="200" y="1220" as="geometry" />
+        </mxCell>
+        <mxCell id="ADMIN-001" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontSize=12;fillColor=#f8cecc;" value="UC-25 회원 강제 탈퇴 (ADMIN-001)" vertex="1">
+          <mxGeometry height="40" width="350" x="990" y="620" as="geometry" />
+        </mxCell>
+        <mxCell id="ADMIN-002" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontSize=12;fillColor=#f8cecc;" value="UC-26 회원 목록 조회·검색 (ADMIN-002)" vertex="1">
+          <mxGeometry height="40" width="350" x="990" y="670" as="geometry" />
+        </mxCell>
+        <mxCell id="ADMIN-003" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontSize=12;fillColor=#f8cecc;" value="UC-27 회원 상세 조회 (ADMIN-003)" vertex="1">
+          <mxGeometry height="40" width="350" x="990" y="720" as="geometry" />
+        </mxCell>
+        <mxCell id="ADMIN-004" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontSize=12;fillColor=#f8cecc;" value="UC-28 비밀번호 문의 처리 (ADMIN-004)" vertex="1">
+          <mxGeometry height="40" width="350" x="990" y="770" as="geometry" />
+        </mxCell>
+        <mxCell id="ADMIN-009" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontSize=12;fillColor=#f8cecc;" value="UC-33 단어 추가 문의 처리 (ADMIN-009)" vertex="1">
+          <mxGeometry height="40" width="350" x="990" y="820" as="geometry" />
+        </mxCell>
+        <mxCell id="ADMIN-005" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontSize=12;fillColor=#f8cecc;" value="UC-29 단어 등록 (ADMIN-005)" vertex="1">
+          <mxGeometry height="40" width="350" x="990" y="870" as="geometry" />
+        </mxCell>
+        <mxCell id="ADMIN-006" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontSize=12;fillColor=#f8cecc;" value="UC-30 단어 수정 (ADMIN-006)" vertex="1">
+          <mxGeometry height="40" width="350" x="990" y="920" as="geometry" />
+        </mxCell>
+        <mxCell id="ADMIN-007" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontSize=12;fillColor=#f8cecc;" value="UC-31 단어 삭제 (ADMIN-007)" vertex="1">
+          <mxGeometry height="40" width="350" x="990" y="970" as="geometry" />
+        </mxCell>
+        <mxCell id="ADMIN-008" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontSize=12;fillColor=#f8cecc;" value="UC-32 단어 일괄 등록 (ADMIN-008)" vertex="1">
+          <mxGeometry height="40" width="350" x="990" y="1020" as="geometry" />
+        </mxCell>
+        <mxCell id="H1" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontSize=12;dashed=1;fillColor=#f5f5f5;" value="현재 비밀번호 확인" vertex="1">
+          <mxGeometry height="40" width="200" x="670" y="270" as="geometry" />
+        </mxCell>
+        <mxCell id="H2" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontSize=12;dashed=1;fillColor=#f5f5f5;" value="잠금 상태 확인" vertex="1">
+          <mxGeometry height="40" width="200" x="670" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="H3" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontSize=12;dashed=1;fillColor=#f5f5f5;" value="소유자 확인" vertex="1">
+          <mxGeometry height="40" width="200" x="670" y="720" as="geometry" />
+        </mxCell>
+        <mxCell id="H4" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontSize=12;dashed=1;fillColor=#f5f5f5;" value="감사 기록 저장" vertex="1">
+          <mxGeometry height="40" width="200" x="670" y="670" as="geometry" />
+        </mxCell>
+        <mxCell id="H5" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontSize=12;dashed=1;fillColor=#f5f5f5;" value="단어 중복·뜻 검증" vertex="1">
+          <mxGeometry height="40" width="200" x="670" y="920" as="geometry" />
+        </mxCell>
+        <mxCell id="actGuest" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;" value="비회원" vertex="1">
+          <mxGeometry height="60" width="30" x="60" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="actMember" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;" value="회원" vertex="1">
+          <mxGeometry height="60" width="30" x="60" y="670" as="geometry" />
+        </mxCell>
+        <mxCell id="actAdmin" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;" value="관리자" vertex="1">
+          <mxGeometry height="60" width="30" x="1410" y="800" as="geometry" />
+        </mxCell>
+        <mxCell id="a1" edge="1" parent="1" source="actGuest" style="endArrow=none;html=1;strokeColor=#666666;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="USER-001" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a2" edge="1" parent="1" source="actGuest" style="endArrow=none;html=1;strokeColor=#666666;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="USER-006" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a3" edge="1" parent="1" source="actMember" style="endArrow=none;html=1;strokeColor=#666666;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="USER-002" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a4" edge="1" parent="1" source="actMember" style="endArrow=none;html=1;strokeColor=#666666;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="USER-004" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a5" edge="1" parent="1" source="actMember" style="endArrow=none;html=1;strokeColor=#666666;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="USER-003" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a6" edge="1" parent="1" source="actMember" style="endArrow=none;html=1;strokeColor=#666666;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="USER-005" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a7" edge="1" parent="1" source="actMember" style="endArrow=none;html=1;strokeColor=#666666;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="WORD-001" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a8" edge="1" parent="1" source="actMember" style="endArrow=none;html=1;strokeColor=#666666;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="WORD-002" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a9" edge="1" parent="1" source="actMember" style="endArrow=none;html=1;strokeColor=#666666;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="BOOK-001" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a10" edge="1" parent="1" source="actMember" style="endArrow=none;html=1;strokeColor=#666666;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="BOOK-002" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a11" edge="1" parent="1" source="actMember" style="endArrow=none;html=1;strokeColor=#666666;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="BOOK-003" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a12" edge="1" parent="1" source="actMember" style="endArrow=none;html=1;strokeColor=#666666;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="BOOK-004" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a13" edge="1" parent="1" source="actMember" style="endArrow=none;html=1;strokeColor=#666666;" target="BOOK-005" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a14" edge="1" parent="1" source="actMember" style="endArrow=none;html=1;strokeColor=#666666;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="BOOK-006" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a15" edge="1" parent="1" source="actMember" style="endArrow=none;html=1;strokeColor=#666666;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="BOOK-007" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a16" edge="1" parent="1" source="actMember" style="endArrow=none;html=1;strokeColor=#666666;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="BOOK-008" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="140" y="850" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="a17" edge="1" parent="1" source="actMember" style="endArrow=none;html=1;strokeColor=#666666;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="TEST-001" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a18" edge="1" parent="1" source="actMember" style="endArrow=none;html=1;strokeColor=#666666;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="TEST-002" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a19" edge="1" parent="1" source="actMember" style="endArrow=none;html=1;strokeColor=#666666;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="TEST-003" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a20" edge="1" parent="1" source="actMember" style="endArrow=none;html=1;strokeColor=#666666;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="TEST-005" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a21" edge="1" parent="1" source="actMember" style="endArrow=none;html=1;strokeColor=#666666;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="TEST-004" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a22" edge="1" parent="1" source="actMember" style="endArrow=none;html=1;strokeColor=#666666;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="INQ-001" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a23" edge="1" parent="1" source="actMember" style="endArrow=none;html=1;strokeColor=#666666;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="INQ-002" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a24" edge="1" parent="1" source="actMember" style="endArrow=none;html=1;strokeColor=#666666;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="INQ-003" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a25" edge="1" parent="1" source="actAdmin" style="endArrow=none;html=1;strokeColor=#666666;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="ADMIN-001" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a26" edge="1" parent="1" source="actAdmin" style="endArrow=none;html=1;strokeColor=#666666;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="ADMIN-002" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a27" edge="1" parent="1" source="actAdmin" style="endArrow=none;html=1;strokeColor=#666666;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="ADMIN-003" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a28" edge="1" parent="1" source="actAdmin" style="endArrow=none;html=1;strokeColor=#666666;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="ADMIN-004" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a29" edge="1" parent="1" source="actAdmin" style="endArrow=none;html=1;strokeColor=#666666;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="ADMIN-009" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a30" edge="1" parent="1" source="actAdmin" style="endArrow=none;html=1;strokeColor=#666666;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="ADMIN-005" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a31" edge="1" parent="1" source="actAdmin" style="endArrow=none;html=1;strokeColor=#666666;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="ADMIN-006" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a32" edge="1" parent="1" source="actAdmin" style="endArrow=none;html=1;strokeColor=#666666;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="ADMIN-007" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a33" edge="1" parent="1" source="actAdmin" style="endArrow=none;html=1;strokeColor=#666666;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="ADMIN-008" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="i1" edge="1" parent="1" source="USER-004" style="endArrow=open;dashed=1;html=1;strokeColor=#444444;fontSize=11;edgeStyle=orthogonalEdgeStyle;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" target="H1" value="«include»">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="i2" edge="1" parent="1" source="USER-005" style="endArrow=open;dashed=1;html=1;strokeColor=#444444;fontSize=11;edgeStyle=orthogonalEdgeStyle;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" target="H1" value="«include»">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="i3" edge="1" parent="1" source="USER-002" style="endArrow=open;dashed=1;html=1;strokeColor=#444444;fontSize=11;edgeStyle=orthogonalEdgeStyle;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" target="H2" value="«include»">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="i4" edge="1" parent="1" source="USER-006" style="endArrow=open;dashed=1;html=1;strokeColor=#444444;fontSize=11;edgeStyle=orthogonalEdgeStyle;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" target="H2" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="i5" edge="1" parent="1" source="BOOK-003" style="endArrow=open;dashed=1;html=1;strokeColor=#444444;fontSize=11;edgeStyle=orthogonalEdgeStyle;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" target="H3" value="«include»">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="i6" edge="1" parent="1" source="BOOK-004" style="endArrow=open;dashed=1;html=1;strokeColor=#444444;fontSize=11;edgeStyle=orthogonalEdgeStyle;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" target="H3" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="i7" edge="1" parent="1" source="BOOK-005" style="endArrow=open;dashed=1;html=1;strokeColor=#444444;fontSize=11;edgeStyle=orthogonalEdgeStyle;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" target="H3" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="i8" edge="1" parent="1" source="BOOK-006" style="endArrow=open;dashed=1;html=1;strokeColor=#444444;fontSize=11;edgeStyle=orthogonalEdgeStyle;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" target="H3" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="i9" edge="1" parent="1" source="TEST-001" style="endArrow=open;dashed=1;html=1;strokeColor=#444444;fontSize=11;edgeStyle=orthogonalEdgeStyle;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" target="H3" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="i10" edge="1" parent="1" source="TEST-005" style="endArrow=open;dashed=1;html=1;strokeColor=#444444;fontSize=11;edgeStyle=orthogonalEdgeStyle;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" target="H3" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="i11" edge="1" parent="1" source="INQ-003" style="endArrow=open;dashed=1;html=1;strokeColor=#444444;fontSize=11;edgeStyle=orthogonalEdgeStyle;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" target="H3" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="i12" edge="1" parent="1" source="ADMIN-001" style="endArrow=open;dashed=1;html=1;strokeColor=#444444;fontSize=11;edgeStyle=orthogonalEdgeStyle;exitX=0;exitY=0.5;entryX=1;entryY=0.5;" target="H4" value="«include»">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="i13" edge="1" parent="1" source="ADMIN-004" style="endArrow=open;dashed=1;html=1;strokeColor=#444444;fontSize=11;edgeStyle=orthogonalEdgeStyle;exitX=0;exitY=0.5;entryX=1;entryY=0.5;" target="H4" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="i14" edge="1" parent="1" source="ADMIN-009" style="endArrow=open;dashed=1;html=1;strokeColor=#444444;fontSize=11;edgeStyle=orthogonalEdgeStyle;exitX=0;exitY=0.5;entryX=1;entryY=0.5;" target="H4" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="i15" edge="1" parent="1" source="ADMIN-005" style="endArrow=open;dashed=1;html=1;strokeColor=#444444;fontSize=11;edgeStyle=orthogonalEdgeStyle;exitX=0;exitY=0.5;entryX=1;entryY=0.5;" target="H4" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="i16" edge="1" parent="1" source="ADMIN-006" style="endArrow=open;dashed=1;html=1;strokeColor=#444444;fontSize=11;edgeStyle=orthogonalEdgeStyle;exitX=0;exitY=0.5;entryX=1;entryY=0.5;" target="H4" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="i17" edge="1" parent="1" source="ADMIN-007" style="endArrow=open;dashed=1;html=1;strokeColor=#444444;fontSize=11;edgeStyle=orthogonalEdgeStyle;exitX=0;exitY=0.5;entryX=1;entryY=0.5;" target="H4" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="i18" edge="1" parent="1" source="ADMIN-008" style="endArrow=open;dashed=1;html=1;strokeColor=#444444;fontSize=11;edgeStyle=orthogonalEdgeStyle;exitX=0;exitY=0.5;entryX=1;entryY=0.5;" target="H4" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="i19" edge="1" parent="1" source="ADMIN-005" style="endArrow=open;dashed=1;html=1;strokeColor=#444444;fontSize=11;edgeStyle=orthogonalEdgeStyle;exitX=0;exitY=0.5;entryX=1;entryY=0.5;" target="H5" value="«include»">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="i20" edge="1" parent="1" source="ADMIN-006" style="endArrow=open;dashed=1;html=1;strokeColor=#444444;fontSize=11;edgeStyle=orthogonalEdgeStyle;exitX=0;exitY=0.5;entryX=1;entryY=0.5;" target="H5" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="i21" edge="1" parent="1" source="ADMIN-008" style="endArrow=open;dashed=1;html=1;strokeColor=#444444;fontSize=11;edgeStyle=orthogonalEdgeStyle;exitX=0;exitY=0.5;entryX=1;entryY=0.5;" target="H5" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="x1" edge="1" parent="1" source="USER-004" style="endArrow=open;dashed=1;html=1;strokeColor=#444444;fontSize=11;edgeStyle=orthogonalEdgeStyle;exitX=1;exitY=0.5;entryX=1;entryY=0.5;" target="USER-002" value="«extend» [임시 비밀번호로 로그인]">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="x2" edge="1" parent="1" source="BOOK-008" style="endArrow=open;dashed=1;html=1;strokeColor=#444444;fontSize=11;edgeStyle=orthogonalEdgeStyle;exitX=1;exitY=0.5;entryX=1;entryY=0.5;" target="BOOK-007" value="«extend» [복사]">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="x3" edge="1" parent="1" source="ADMIN-005" style="endArrow=open;dashed=1;html=1;strokeColor=#444444;fontSize=11;edgeStyle=orthogonalEdgeStyle;exitX=0;exitY=0.5;entryX=0;entryY=0.5;" target="ADMIN-009" value="«extend» [신규 등록으로 완료]">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="x4" edge="1" parent="1" source="TEST-001" style="endArrow=open;dashed=1;html=1;strokeColor=#444444;fontSize=11;edgeStyle=orthogonalEdgeStyle;exitX=1;exitY=0.5;entryX=1;entryY=0.5;" target="TEST-002" value="«include»">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="x5" edge="1" parent="1" source="TEST-002" style="endArrow=open;dashed=1;html=1;strokeColor=#444444;fontSize=11;edgeStyle=orthogonalEdgeStyle;exitX=1;exitY=0.5;entryX=1;entryY=0.5;" target="TEST-003" value="«include»">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="legTitle" parent="1" style="text;html=1;fontStyle=1;align=left;" value="범례 (색 = 기능 분류)" vertex="1">
+          <mxGeometry height="24" width="200" x="1400" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="leg0" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=11;fillColor=#fff2cc;" value="단어 (WORD)" vertex="1">
+          <mxGeometry height="24" width="160" x="1400" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="leg1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=11;fillColor=#dae8fc;" value="사용자 (USER)" vertex="1">
+          <mxGeometry height="24" width="160" x="1400" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="leg2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=11;fillColor=#d5e8d4;" value="단어집 (BOOK)" vertex="1">
+          <mxGeometry height="24" width="160" x="1400" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="leg3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=11;fillColor=#e1d5e7;" value="단어시험 (TEST)" vertex="1">
+          <mxGeometry height="24" width="160" x="1400" y="140" as="geometry" />
+        </mxCell>
+        <mxCell id="leg4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=11;fillColor=#ffe6cc;" value="문의 (INQ)" vertex="1">
+          <mxGeometry height="24" width="160" x="1400" y="170" as="geometry" />
+        </mxCell>
+        <mxCell id="leg5" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=11;fillColor=#f8cecc;" value="관리자 (ADMIN)" vertex="1">
+          <mxGeometry height="24" width="160" x="1400" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="legNote" parent="1" style="text;html=1;whiteSpace=wrap;align=left;fontSize=11;" value="점선 타원 = 여러 기능이 공통으로 포함하는 처리" vertex="1">
+          <mxGeometry height="40" width="200" x="1400" y="230" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram name="Page-1의 복사본" id="4T2nNjW4frua-JP9BUkF">
+    <mxGraphModel dx="1588" dy="2792" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1654" pageHeight="1370" background="#ffffff" math="0" shadow="0">
+      <root>
+        <mxCell id="QLmHziSEHRygGq1WJTkE-0" />
+        <mxCell id="QLmHziSEHRygGq1WJTkE-1" parent="QLmHziSEHRygGq1WJTkE-0" />
+        <mxCell id="QLmHziSEHRygGq1WJTkE-2" parent="QLmHziSEHRygGq1WJTkE-1" style="rounded=0;whiteSpace=wrap;html=1;verticalAlign=top;fontStyle=1;fillColor=none;" value="독일어 단어장 웹서비스 (Wortschatz) - SRS/FRS v6 기준" vertex="1">
+          <mxGeometry height="1290" width="1190" x="170" y="-10" as="geometry" />
+        </mxCell>
+        <mxCell id="QLmHziSEHRygGq1WJTkE-3" parent="QLmHziSEHRygGq1WJTkE-1" style="ellipse;whiteSpace=wrap;html=1;fontSize=12;fillColor=#dae8fc;" value="UC-03 회원가입 (USER-001)" vertex="1">
+          <mxGeometry height="40" width="350" x="200" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="QLmHziSEHRygGq1WJTkE-4" parent="QLmHziSEHRygGq1WJTkE-1" style="ellipse;whiteSpace=wrap;html=1;fontSize=12;fillColor=#dae8fc;" value="UC-08 비밀번호 문의 (USER-006)" vertex="1">
+          <mxGeometry height="40" width="350" x="200" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="QLmHziSEHRygGq1WJTkE-5" parent="QLmHziSEHRygGq1WJTkE-1" style="ellipse;whiteSpace=wrap;html=1;fontSize=12;fillColor=#dae8fc;" value="UC-04 로그인 (USER-002)" vertex="1">
+          <mxGeometry height="40" width="350" x="200" y="170" as="geometry" />
+        </mxCell>
+        <mxCell id="QLmHziSEHRygGq1WJTkE-6" parent="QLmHziSEHRygGq1WJTkE-1" style="ellipse;whiteSpace=wrap;html=1;fontSize=12;fillColor=#dae8fc;" value="UC-06 회원 정보 수정 (USER-004)" vertex="1">
+          <mxGeometry height="40" width="350" x="200" y="220" as="geometry" />
+        </mxCell>
+        <mxCell id="QLmHziSEHRygGq1WJTkE-7" parent="QLmHziSEHRygGq1WJTkE-1" style="ellipse;whiteSpace=wrap;html=1;fontSize=12;fillColor=#dae8fc;" value="UC-05 로그아웃 (USER-003)" vertex="1">
+          <mxGeometry height="40" width="350" x="200" y="270" as="geometry" />
+        </mxCell>
+        <mxCell id="QLmHziSEHRygGq1WJTkE-8" parent="QLmHziSEHRygGq1WJTkE-1" style="ellipse;whiteSpace=wrap;html=1;fontSize=12;fillColor=#dae8fc;" value="UC-07 회원 탈퇴 (USER-005)" vertex="1">
+          <mxGeometry height="40" width="350" x="200" y="320" as="geometry" />
+        </mxCell>
+        <mxCell id="QLmHziSEHRygGq1WJTkE-9" parent="QLmHziSEHRygGq1WJTkE-1" style="ellipse;whiteSpace=wrap;html=1;fontSize=12;fillColor=#fff2cc;" value="UC-01 단어 목록 조회·검색 (WORD-001)" vertex="1">
+          <mxGeometry height="40" width="350" x="200" y="370" as="geometry" />
+        </mxCell>
+        <mxCell id="QLmHziSEHRygGq1WJTkE-10" parent="QLmHziSEHRygGq1WJTkE-1" style="ellipse;whiteSpace=wrap;html=1;fontSize=12;fillColor=#fff2cc;" value="UC-02 단어 상세 조회 (WORD-002)" vertex="1">
+          <mxGeometry height="40" width="350" x="200" y="420" as="geometry" />
+        </mxCell>
+        <mxCell id="QLmHziSEHRygGq1WJTkE-11" parent="QLmHziSEHRygGq1WJTkE-1" style="ellipse;whiteSpace=wrap;html=1;fontSize=12;fillColor=#d5e8d4;" value="UC-09 단어집 만들기 (BOOK-001)" vertex="1">
+          <mxGeometry height="40" width="350" x="200" y="470" as="geometry" />
+        </mxCell>
+        <mxCell id="QLmHziSEHRygGq1WJTkE-12" parent="QLmHziSEHRygGq1WJTkE-1" style="ellipse;whiteSpace=wrap;html=1;fontSize=12;fillColor=#d5e8d4;" value="UC-10 내 단어집 목록 조회 (BOOK-002)" vertex="1">
+          <mxGeometry height="40" width="350" x="200" y="520" as="geometry" />
+        </mxCell>
+        <mxCell id="QLmHziSEHRygGq1WJTkE-13" parent="QLmHziSEHRygGq1WJTkE-1" style="ellipse;whiteSpace=wrap;html=1;fontSize=12;fillColor=#d5e8d4;" value="UC-11 단어집 조회·수정·삭제 (BOOK-003)" vertex="1">
+          <mxGeometry height="40" width="350" x="200" y="570" as="geometry" />
+        </mxCell>
+        <mxCell id="QLmHziSEHRygGq1WJTkE-14" parent="QLmHziSEHRygGq1WJTkE-1" style="ellipse;whiteSpace=wrap;html=1;fontSize=12;fillColor=#d5e8d4;" value="UC-12 단어집에 단어 담기 (BOOK-004)" vertex="1">
+          <mxGeometry height="40" width="350" x="200" y="620" as="geometry" />
+        </mxCell>
+        <mxCell id="QLmHziSEHRygGq1WJTkE-15" parent="QLmHziSEHRygGq1WJTkE-1" style="ellipse;whiteSpace=wrap;html=1;fontSize=12;fillColor=#d5e8d4;" value="UC-13 단어집에서 단어 빼기 (BOOK-005)" vertex="1">
+          <mxGeometry height="40" width="350" x="200" y="670" as="geometry" />
+        </mxCell>
+        <mxCell id="QLmHziSEHRygGq1WJTkE-16" parent="QLmHziSEHRygGq1WJTkE-1" style="ellipse;whiteSpace=wrap;html=1;fontSize=12;fillColor=#d5e8d4;" value="UC-14 단어집 공개 설정 (BOOK-006)" vertex="1">
+          <mxGeometry height="40" width="350" x="200" y="720" as="geometry" />
+        </mxCell>
+        <mxCell id="QLmHziSEHRygGq1WJTkE-17" parent="QLmHziSEHRygGq1WJTkE-1" style="ellipse;whiteSpace=wrap;html=1;fontSize=12;fillColor=#d5e8d4;" value="UC-15 공개 단어집 목록·검색·열람 (BOOK-007)" vertex="1">
+          <mxGeometry height="40" width="350" x="200" y="770" as="geometry" />
+        </mxCell>
+        <mxCell id="QLmHziSEHRygGq1WJTkE-18" parent="QLmHziSEHRygGq1WJTkE-1" style="ellipse;whiteSpace=wrap;html=1;fontSize=12;fillColor=#d5e8d4;" value="UC-16 공개 단어집 복사 (BOOK-008)" vertex="1">
+          <mxGeometry height="40" width="350" x="200" y="820" as="geometry" />
+        </mxCell>
+        <mxCell id="QLmHziSEHRygGq1WJTkE-19" parent="QLmHziSEHRygGq1WJTkE-1" style="ellipse;whiteSpace=wrap;html=1;fontSize=12;fillColor=#e1d5e7;" value="UC-17 시험 시작 (TEST-001)" vertex="1">
+          <mxGeometry height="40" width="350" x="200" y="870" as="geometry" />
+        </mxCell>
+        <mxCell id="QLmHziSEHRygGq1WJTkE-20" parent="QLmHziSEHRygGq1WJTkE-1" style="ellipse;whiteSpace=wrap;html=1;fontSize=12;fillColor=#e1d5e7;" value="UC-18 시험 출제·풀이 (TEST-002)" vertex="1">
+          <mxGeometry height="40" width="350" x="200" y="920" as="geometry" />
+        </mxCell>
+        <mxCell id="QLmHziSEHRygGq1WJTkE-21" parent="QLmHziSEHRygGq1WJTkE-1" style="ellipse;whiteSpace=wrap;html=1;fontSize=12;fillColor=#e1d5e7;" value="UC-19 제출·채점 (TEST-003)" vertex="1">
+          <mxGeometry height="40" width="350" x="200" y="970" as="geometry" />
+        </mxCell>
+        <mxCell id="QLmHziSEHRygGq1WJTkE-22" parent="QLmHziSEHRygGq1WJTkE-1" style="ellipse;whiteSpace=wrap;html=1;fontSize=12;fillColor=#e1d5e7;" value="UC-21 오답 다시 풀기 (TEST-005)" vertex="1">
+          <mxGeometry height="40" width="350" x="200" y="1020" as="geometry" />
+        </mxCell>
+        <mxCell id="QLmHziSEHRygGq1WJTkE-23" parent="QLmHziSEHRygGq1WJTkE-1" style="ellipse;whiteSpace=wrap;html=1;fontSize=12;fillColor=#e1d5e7;" value="UC-20 시험 기록 조회 (TEST-004)" vertex="1">
+          <mxGeometry height="40" width="350" x="200" y="1070" as="geometry" />
+        </mxCell>
+        <mxCell id="QLmHziSEHRygGq1WJTkE-24" parent="QLmHziSEHRygGq1WJTkE-1" style="ellipse;whiteSpace=wrap;html=1;fontSize=12;fillColor=#ffe6cc;" value="UC-22 단어 추가 문의 등록 (INQ-001)" vertex="1">
+          <mxGeometry height="40" width="350" x="200" y="1120" as="geometry" />
+        </mxCell>
+        <mxCell id="QLmHziSEHRygGq1WJTkE-25" parent="QLmHziSEHRygGq1WJTkE-1" style="ellipse;whiteSpace=wrap;html=1;fontSize=12;fillColor=#ffe6cc;" value="UC-23 내 문의 조회 (INQ-002)" vertex="1">
+          <mxGeometry height="40" width="350" x="200" y="1170" as="geometry" />
+        </mxCell>
+        <mxCell id="QLmHziSEHRygGq1WJTkE-26" parent="QLmHziSEHRygGq1WJTkE-1" style="ellipse;whiteSpace=wrap;html=1;fontSize=12;fillColor=#ffe6cc;" value="UC-24 문의 취소 (INQ-003)" vertex="1">
+          <mxGeometry height="40" width="350" x="200" y="1220" as="geometry" />
+        </mxCell>
+        <mxCell id="QLmHziSEHRygGq1WJTkE-27" parent="QLmHziSEHRygGq1WJTkE-1" style="ellipse;whiteSpace=wrap;html=1;fontSize=12;fillColor=#f8cecc;" value="UC-25 회원 강제 탈퇴 (ADMIN-001)" vertex="1">
+          <mxGeometry height="40" width="350" x="990" y="620" as="geometry" />
+        </mxCell>
+        <mxCell id="QLmHziSEHRygGq1WJTkE-28" parent="QLmHziSEHRygGq1WJTkE-1" style="ellipse;whiteSpace=wrap;html=1;fontSize=12;fillColor=#f8cecc;" value="UC-26 회원 목록 조회·검색 (ADMIN-002)" vertex="1">
+          <mxGeometry height="40" width="350" x="990" y="670" as="geometry" />
+        </mxCell>
+        <mxCell id="QLmHziSEHRygGq1WJTkE-29" parent="QLmHziSEHRygGq1WJTkE-1" style="ellipse;whiteSpace=wrap;html=1;fontSize=12;fillColor=#f8cecc;" value="UC-27 회원 상세 조회 (ADMIN-003)" vertex="1">
+          <mxGeometry height="40" width="350" x="990" y="720" as="geometry" />
+        </mxCell>
+        <mxCell id="QLmHziSEHRygGq1WJTkE-30" parent="QLmHziSEHRygGq1WJTkE-1" style="ellipse;whiteSpace=wrap;html=1;fontSize=12;fillColor=#f8cecc;" value="UC-28 비밀번호 문의 처리 (ADMIN-004)" vertex="1">
+          <mxGeometry height="40" width="350" x="990" y="770" as="geometry" />
+        </mxCell>
+        <mxCell id="QLmHziSEHRygGq1WJTkE-31" parent="QLmHziSEHRygGq1WJTkE-1" style="ellipse;whiteSpace=wrap;html=1;fontSize=12;fillColor=#f8cecc;" value="UC-33 단어 추가 문의 처리 (ADMIN-009)" vertex="1">
+          <mxGeometry height="40" width="350" x="990" y="820" as="geometry" />
+        </mxCell>
+        <mxCell id="QLmHziSEHRygGq1WJTkE-32" parent="QLmHziSEHRygGq1WJTkE-1" style="ellipse;whiteSpace=wrap;html=1;fontSize=12;fillColor=#f8cecc;" value="UC-29 단어 등록 (ADMIN-005)" vertex="1">
+          <mxGeometry height="40" width="350" x="990" y="870" as="geometry" />
+        </mxCell>
+        <mxCell id="QLmHziSEHRygGq1WJTkE-33" parent="QLmHziSEHRygGq1WJTkE-1" style="ellipse;whiteSpace=wrap;html=1;fontSize=12;fillColor=#f8cecc;" value="UC-30 단어 수정 (ADMIN-006)" vertex="1">
+          <mxGeometry height="40" width="350" x="990" y="920" as="geometry" />
+        </mxCell>
+        <mxCell id="QLmHziSEHRygGq1WJTkE-34" parent="QLmHziSEHRygGq1WJTkE-1" style="ellipse;whiteSpace=wrap;html=1;fontSize=12;fillColor=#f8cecc;" value="UC-31 단어 삭제 (ADMIN-007)" vertex="1">
+          <mxGeometry height="40" width="350" x="990" y="970" as="geometry" />
+        </mxCell>
+        <mxCell id="QLmHziSEHRygGq1WJTkE-35" parent="QLmHziSEHRygGq1WJTkE-1" style="ellipse;whiteSpace=wrap;html=1;fontSize=12;fillColor=#f8cecc;" value="UC-32 단어 일괄 등록 (ADMIN-008)" vertex="1">
+          <mxGeometry height="40" width="350" x="990" y="1020" as="geometry" />
+        </mxCell>
+        <mxCell id="QLmHziSEHRygGq1WJTkE-36" parent="QLmHziSEHRygGq1WJTkE-1" style="ellipse;whiteSpace=wrap;html=1;fontSize=12;dashed=1;fillColor=#f5f5f5;" value="현재 비밀번호 확인" vertex="1">
+          <mxGeometry height="40" width="200" x="670" y="270" as="geometry" />
+        </mxCell>
+        <mxCell id="QLmHziSEHRygGq1WJTkE-37" parent="QLmHziSEHRygGq1WJTkE-1" style="ellipse;whiteSpace=wrap;html=1;fontSize=12;dashed=1;fillColor=#f5f5f5;" value="잠금 상태 확인" vertex="1">
+          <mxGeometry height="40" width="200" x="670" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="QLmHziSEHRygGq1WJTkE-38" parent="QLmHziSEHRygGq1WJTkE-1" style="ellipse;whiteSpace=wrap;html=1;fontSize=12;dashed=1;fillColor=#f5f5f5;" value="소유자 확인" vertex="1">
+          <mxGeometry height="40" width="200" x="670" y="720" as="geometry" />
+        </mxCell>
+        <mxCell id="QLmHziSEHRygGq1WJTkE-39" parent="QLmHziSEHRygGq1WJTkE-1" style="ellipse;whiteSpace=wrap;html=1;fontSize=12;dashed=1;fillColor=#f5f5f5;" value="감사 기록 저장" vertex="1">
+          <mxGeometry height="40" width="200" x="670" y="670" as="geometry" />
+        </mxCell>
+        <mxCell id="QLmHziSEHRygGq1WJTkE-40" parent="QLmHziSEHRygGq1WJTkE-1" style="ellipse;whiteSpace=wrap;html=1;fontSize=12;dashed=1;fillColor=#f5f5f5;" value="단어 중복·뜻 검증" vertex="1">
+          <mxGeometry height="40" width="200" x="670" y="920" as="geometry" />
+        </mxCell>
+        <mxCell id="QLmHziSEHRygGq1WJTkE-41" parent="QLmHziSEHRygGq1WJTkE-1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;" value="비회원" vertex="1">
+          <mxGeometry height="60" width="30" x="60" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="QLmHziSEHRygGq1WJTkE-42" parent="QLmHziSEHRygGq1WJTkE-1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;" value="회원" vertex="1">
+          <mxGeometry height="60" width="30" x="60" y="670" as="geometry" />
+        </mxCell>
+        <mxCell id="QLmHziSEHRygGq1WJTkE-43" parent="QLmHziSEHRygGq1WJTkE-1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;" value="관리자" vertex="1">
+          <mxGeometry height="60" width="30" x="1410" y="800" as="geometry" />
+        </mxCell>
+        <mxCell id="QLmHziSEHRygGq1WJTkE-44" edge="1" parent="QLmHziSEHRygGq1WJTkE-1" source="QLmHziSEHRygGq1WJTkE-41" style="endArrow=none;html=1;strokeColor=#666666;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="QLmHziSEHRygGq1WJTkE-3" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="QLmHziSEHRygGq1WJTkE-45" edge="1" parent="QLmHziSEHRygGq1WJTkE-1" source="QLmHziSEHRygGq1WJTkE-41" style="endArrow=none;html=1;strokeColor=#666666;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="QLmHziSEHRygGq1WJTkE-4" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="QLmHziSEHRygGq1WJTkE-46" edge="1" parent="QLmHziSEHRygGq1WJTkE-1" source="QLmHziSEHRygGq1WJTkE-42" style="endArrow=none;html=1;strokeColor=#666666;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="QLmHziSEHRygGq1WJTkE-5" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="QLmHziSEHRygGq1WJTkE-47" edge="1" parent="QLmHziSEHRygGq1WJTkE-1" source="QLmHziSEHRygGq1WJTkE-42" style="endArrow=none;html=1;strokeColor=#666666;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="QLmHziSEHRygGq1WJTkE-6" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="QLmHziSEHRygGq1WJTkE-48" edge="1" parent="QLmHziSEHRygGq1WJTkE-1" source="QLmHziSEHRygGq1WJTkE-42" style="endArrow=none;html=1;strokeColor=#666666;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="QLmHziSEHRygGq1WJTkE-7" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="QLmHziSEHRygGq1WJTkE-49" edge="1" parent="QLmHziSEHRygGq1WJTkE-1" source="QLmHziSEHRygGq1WJTkE-42" style="endArrow=none;html=1;strokeColor=#666666;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="QLmHziSEHRygGq1WJTkE-8" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="QLmHziSEHRygGq1WJTkE-50" edge="1" parent="QLmHziSEHRygGq1WJTkE-1" source="QLmHziSEHRygGq1WJTkE-42" style="endArrow=none;html=1;strokeColor=#666666;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="QLmHziSEHRygGq1WJTkE-9" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="QLmHziSEHRygGq1WJTkE-51" edge="1" parent="QLmHziSEHRygGq1WJTkE-1" source="QLmHziSEHRygGq1WJTkE-42" style="endArrow=none;html=1;strokeColor=#666666;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="QLmHziSEHRygGq1WJTkE-10" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="QLmHziSEHRygGq1WJTkE-52" edge="1" parent="QLmHziSEHRygGq1WJTkE-1" source="QLmHziSEHRygGq1WJTkE-42" style="endArrow=none;html=1;strokeColor=#666666;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="QLmHziSEHRygGq1WJTkE-11" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="QLmHziSEHRygGq1WJTkE-53" edge="1" parent="QLmHziSEHRygGq1WJTkE-1" source="QLmHziSEHRygGq1WJTkE-42" style="endArrow=none;html=1;strokeColor=#666666;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="QLmHziSEHRygGq1WJTkE-12" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="QLmHziSEHRygGq1WJTkE-54" edge="1" parent="QLmHziSEHRygGq1WJTkE-1" source="QLmHziSEHRygGq1WJTkE-42" style="endArrow=none;html=1;strokeColor=#666666;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="QLmHziSEHRygGq1WJTkE-13" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="QLmHziSEHRygGq1WJTkE-55" edge="1" parent="QLmHziSEHRygGq1WJTkE-1" source="QLmHziSEHRygGq1WJTkE-42" style="endArrow=none;html=1;strokeColor=#666666;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="QLmHziSEHRygGq1WJTkE-14" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="QLmHziSEHRygGq1WJTkE-56" edge="1" parent="QLmHziSEHRygGq1WJTkE-1" source="QLmHziSEHRygGq1WJTkE-42" style="endArrow=none;html=1;strokeColor=#666666;" target="QLmHziSEHRygGq1WJTkE-15" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="QLmHziSEHRygGq1WJTkE-57" edge="1" parent="QLmHziSEHRygGq1WJTkE-1" source="QLmHziSEHRygGq1WJTkE-42" style="endArrow=none;html=1;strokeColor=#666666;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="QLmHziSEHRygGq1WJTkE-16" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="QLmHziSEHRygGq1WJTkE-58" edge="1" parent="QLmHziSEHRygGq1WJTkE-1" source="QLmHziSEHRygGq1WJTkE-42" style="endArrow=none;html=1;strokeColor=#666666;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="QLmHziSEHRygGq1WJTkE-17" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="QLmHziSEHRygGq1WJTkE-59" edge="1" parent="QLmHziSEHRygGq1WJTkE-1" source="QLmHziSEHRygGq1WJTkE-42" style="endArrow=none;html=1;strokeColor=#666666;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="QLmHziSEHRygGq1WJTkE-18" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="140" y="850" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="QLmHziSEHRygGq1WJTkE-60" edge="1" parent="QLmHziSEHRygGq1WJTkE-1" source="QLmHziSEHRygGq1WJTkE-42" style="endArrow=none;html=1;strokeColor=#666666;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="QLmHziSEHRygGq1WJTkE-19" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="QLmHziSEHRygGq1WJTkE-61" edge="1" parent="QLmHziSEHRygGq1WJTkE-1" source="QLmHziSEHRygGq1WJTkE-42" style="endArrow=none;html=1;strokeColor=#666666;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="QLmHziSEHRygGq1WJTkE-20" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="QLmHziSEHRygGq1WJTkE-62" edge="1" parent="QLmHziSEHRygGq1WJTkE-1" source="QLmHziSEHRygGq1WJTkE-42" style="endArrow=none;html=1;strokeColor=#666666;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="QLmHziSEHRygGq1WJTkE-21" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="QLmHziSEHRygGq1WJTkE-63" edge="1" parent="QLmHziSEHRygGq1WJTkE-1" source="QLmHziSEHRygGq1WJTkE-42" style="endArrow=none;html=1;strokeColor=#666666;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="QLmHziSEHRygGq1WJTkE-22" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="QLmHziSEHRygGq1WJTkE-64" edge="1" parent="QLmHziSEHRygGq1WJTkE-1" source="QLmHziSEHRygGq1WJTkE-42" style="endArrow=none;html=1;strokeColor=#666666;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="QLmHziSEHRygGq1WJTkE-23" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="QLmHziSEHRygGq1WJTkE-65" edge="1" parent="QLmHziSEHRygGq1WJTkE-1" source="QLmHziSEHRygGq1WJTkE-42" style="endArrow=none;html=1;strokeColor=#666666;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="QLmHziSEHRygGq1WJTkE-24" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="QLmHziSEHRygGq1WJTkE-66" edge="1" parent="QLmHziSEHRygGq1WJTkE-1" source="QLmHziSEHRygGq1WJTkE-42" style="endArrow=none;html=1;strokeColor=#666666;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="QLmHziSEHRygGq1WJTkE-25" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="QLmHziSEHRygGq1WJTkE-67" edge="1" parent="QLmHziSEHRygGq1WJTkE-1" source="QLmHziSEHRygGq1WJTkE-42" style="endArrow=none;html=1;strokeColor=#666666;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="QLmHziSEHRygGq1WJTkE-26" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="QLmHziSEHRygGq1WJTkE-68" edge="1" parent="QLmHziSEHRygGq1WJTkE-1" source="QLmHziSEHRygGq1WJTkE-43" style="endArrow=none;html=1;strokeColor=#666666;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="QLmHziSEHRygGq1WJTkE-27" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="QLmHziSEHRygGq1WJTkE-69" edge="1" parent="QLmHziSEHRygGq1WJTkE-1" source="QLmHziSEHRygGq1WJTkE-43" style="endArrow=none;html=1;strokeColor=#666666;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="QLmHziSEHRygGq1WJTkE-28" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="QLmHziSEHRygGq1WJTkE-70" edge="1" parent="QLmHziSEHRygGq1WJTkE-1" source="QLmHziSEHRygGq1WJTkE-43" style="endArrow=none;html=1;strokeColor=#666666;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="QLmHziSEHRygGq1WJTkE-29" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="QLmHziSEHRygGq1WJTkE-71" edge="1" parent="QLmHziSEHRygGq1WJTkE-1" source="QLmHziSEHRygGq1WJTkE-43" style="endArrow=none;html=1;strokeColor=#666666;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="QLmHziSEHRygGq1WJTkE-30" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="QLmHziSEHRygGq1WJTkE-72" edge="1" parent="QLmHziSEHRygGq1WJTkE-1" source="QLmHziSEHRygGq1WJTkE-43" style="endArrow=none;html=1;strokeColor=#666666;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="QLmHziSEHRygGq1WJTkE-31" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="QLmHziSEHRygGq1WJTkE-73" edge="1" parent="QLmHziSEHRygGq1WJTkE-1" source="QLmHziSEHRygGq1WJTkE-43" style="endArrow=none;html=1;strokeColor=#666666;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="QLmHziSEHRygGq1WJTkE-32" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="QLmHziSEHRygGq1WJTkE-74" edge="1" parent="QLmHziSEHRygGq1WJTkE-1" source="QLmHziSEHRygGq1WJTkE-43" style="endArrow=none;html=1;strokeColor=#666666;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="QLmHziSEHRygGq1WJTkE-33" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="QLmHziSEHRygGq1WJTkE-75" edge="1" parent="QLmHziSEHRygGq1WJTkE-1" source="QLmHziSEHRygGq1WJTkE-43" style="endArrow=none;html=1;strokeColor=#666666;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="QLmHziSEHRygGq1WJTkE-34" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="QLmHziSEHRygGq1WJTkE-76" edge="1" parent="QLmHziSEHRygGq1WJTkE-1" source="QLmHziSEHRygGq1WJTkE-43" style="endArrow=none;html=1;strokeColor=#666666;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="QLmHziSEHRygGq1WJTkE-35" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="QLmHziSEHRygGq1WJTkE-77" edge="1" parent="QLmHziSEHRygGq1WJTkE-1" source="QLmHziSEHRygGq1WJTkE-6" style="endArrow=open;dashed=1;html=1;strokeColor=#444444;fontSize=11;edgeStyle=orthogonalEdgeStyle;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" target="QLmHziSEHRygGq1WJTkE-36" value="«include»">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="QLmHziSEHRygGq1WJTkE-78" edge="1" parent="QLmHziSEHRygGq1WJTkE-1" source="QLmHziSEHRygGq1WJTkE-8" style="endArrow=open;dashed=1;html=1;strokeColor=#444444;fontSize=11;edgeStyle=orthogonalEdgeStyle;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" target="QLmHziSEHRygGq1WJTkE-36" value="«include»">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="QLmHziSEHRygGq1WJTkE-79" edge="1" parent="QLmHziSEHRygGq1WJTkE-1" source="QLmHziSEHRygGq1WJTkE-5" style="endArrow=open;dashed=1;html=1;strokeColor=#444444;fontSize=11;edgeStyle=orthogonalEdgeStyle;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" target="QLmHziSEHRygGq1WJTkE-37" value="«include»">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="QLmHziSEHRygGq1WJTkE-80" edge="1" parent="QLmHziSEHRygGq1WJTkE-1" source="QLmHziSEHRygGq1WJTkE-4" style="endArrow=open;dashed=1;html=1;strokeColor=#444444;fontSize=11;edgeStyle=orthogonalEdgeStyle;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" target="QLmHziSEHRygGq1WJTkE-37" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="QLmHziSEHRygGq1WJTkE-81" edge="1" parent="QLmHziSEHRygGq1WJTkE-1" source="QLmHziSEHRygGq1WJTkE-13" style="endArrow=open;dashed=1;html=1;strokeColor=#444444;fontSize=11;edgeStyle=orthogonalEdgeStyle;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" target="QLmHziSEHRygGq1WJTkE-38" value="«include»">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="QLmHziSEHRygGq1WJTkE-82" edge="1" parent="QLmHziSEHRygGq1WJTkE-1" source="QLmHziSEHRygGq1WJTkE-14" style="endArrow=open;dashed=1;html=1;strokeColor=#444444;fontSize=11;edgeStyle=orthogonalEdgeStyle;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" target="QLmHziSEHRygGq1WJTkE-38" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="QLmHziSEHRygGq1WJTkE-83" edge="1" parent="QLmHziSEHRygGq1WJTkE-1" source="QLmHziSEHRygGq1WJTkE-15" style="endArrow=open;dashed=1;html=1;strokeColor=#444444;fontSize=11;edgeStyle=orthogonalEdgeStyle;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" target="QLmHziSEHRygGq1WJTkE-38" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="QLmHziSEHRygGq1WJTkE-84" edge="1" parent="QLmHziSEHRygGq1WJTkE-1" source="QLmHziSEHRygGq1WJTkE-16" style="endArrow=open;dashed=1;html=1;strokeColor=#444444;fontSize=11;edgeStyle=orthogonalEdgeStyle;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" target="QLmHziSEHRygGq1WJTkE-38" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="QLmHziSEHRygGq1WJTkE-85" edge="1" parent="QLmHziSEHRygGq1WJTkE-1" source="QLmHziSEHRygGq1WJTkE-19" style="endArrow=open;dashed=1;html=1;strokeColor=#444444;fontSize=11;edgeStyle=orthogonalEdgeStyle;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" target="QLmHziSEHRygGq1WJTkE-38" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="QLmHziSEHRygGq1WJTkE-86" edge="1" parent="QLmHziSEHRygGq1WJTkE-1" source="QLmHziSEHRygGq1WJTkE-22" style="endArrow=open;dashed=1;html=1;strokeColor=#444444;fontSize=11;edgeStyle=orthogonalEdgeStyle;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" target="QLmHziSEHRygGq1WJTkE-38" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="QLmHziSEHRygGq1WJTkE-87" edge="1" parent="QLmHziSEHRygGq1WJTkE-1" source="QLmHziSEHRygGq1WJTkE-26" style="endArrow=open;dashed=1;html=1;strokeColor=#444444;fontSize=11;edgeStyle=orthogonalEdgeStyle;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" target="QLmHziSEHRygGq1WJTkE-38" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="QLmHziSEHRygGq1WJTkE-88" edge="1" parent="QLmHziSEHRygGq1WJTkE-1" source="QLmHziSEHRygGq1WJTkE-27" style="endArrow=open;dashed=1;html=1;strokeColor=#444444;fontSize=11;edgeStyle=orthogonalEdgeStyle;exitX=0;exitY=0.5;entryX=1;entryY=0.5;" target="QLmHziSEHRygGq1WJTkE-39" value="«include»">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="QLmHziSEHRygGq1WJTkE-89" edge="1" parent="QLmHziSEHRygGq1WJTkE-1" source="QLmHziSEHRygGq1WJTkE-30" style="endArrow=open;dashed=1;html=1;strokeColor=#444444;fontSize=11;edgeStyle=orthogonalEdgeStyle;exitX=0;exitY=0.5;entryX=1;entryY=0.5;" target="QLmHziSEHRygGq1WJTkE-39" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="QLmHziSEHRygGq1WJTkE-90" edge="1" parent="QLmHziSEHRygGq1WJTkE-1" source="QLmHziSEHRygGq1WJTkE-31" style="endArrow=open;dashed=1;html=1;strokeColor=#444444;fontSize=11;edgeStyle=orthogonalEdgeStyle;exitX=0;exitY=0.5;entryX=1;entryY=0.5;" target="QLmHziSEHRygGq1WJTkE-39" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="QLmHziSEHRygGq1WJTkE-91" edge="1" parent="QLmHziSEHRygGq1WJTkE-1" source="QLmHziSEHRygGq1WJTkE-32" style="endArrow=open;dashed=1;html=1;strokeColor=#444444;fontSize=11;edgeStyle=orthogonalEdgeStyle;exitX=0;exitY=0.5;entryX=1;entryY=0.5;" target="QLmHziSEHRygGq1WJTkE-39" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="QLmHziSEHRygGq1WJTkE-92" edge="1" parent="QLmHziSEHRygGq1WJTkE-1" source="QLmHziSEHRygGq1WJTkE-33" style="endArrow=open;dashed=1;html=1;strokeColor=#444444;fontSize=11;edgeStyle=orthogonalEdgeStyle;exitX=0;exitY=0.5;entryX=1;entryY=0.5;" target="QLmHziSEHRygGq1WJTkE-39" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="QLmHziSEHRygGq1WJTkE-93" edge="1" parent="QLmHziSEHRygGq1WJTkE-1" source="QLmHziSEHRygGq1WJTkE-34" style="endArrow=open;dashed=1;html=1;strokeColor=#444444;fontSize=11;edgeStyle=orthogonalEdgeStyle;exitX=0;exitY=0.5;entryX=1;entryY=0.5;" target="QLmHziSEHRygGq1WJTkE-39" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="QLmHziSEHRygGq1WJTkE-94" edge="1" parent="QLmHziSEHRygGq1WJTkE-1" source="QLmHziSEHRygGq1WJTkE-35" style="endArrow=open;dashed=1;html=1;strokeColor=#444444;fontSize=11;edgeStyle=orthogonalEdgeStyle;exitX=0;exitY=0.5;entryX=1;entryY=0.5;" target="QLmHziSEHRygGq1WJTkE-39" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="QLmHziSEHRygGq1WJTkE-95" edge="1" parent="QLmHziSEHRygGq1WJTkE-1" source="QLmHziSEHRygGq1WJTkE-32" style="endArrow=open;dashed=1;html=1;strokeColor=#444444;fontSize=11;edgeStyle=orthogonalEdgeStyle;exitX=0;exitY=0.5;entryX=1;entryY=0.5;" target="QLmHziSEHRygGq1WJTkE-40" value="«include»">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="QLmHziSEHRygGq1WJTkE-96" edge="1" parent="QLmHziSEHRygGq1WJTkE-1" source="QLmHziSEHRygGq1WJTkE-33" style="endArrow=open;dashed=1;html=1;strokeColor=#444444;fontSize=11;edgeStyle=orthogonalEdgeStyle;exitX=0;exitY=0.5;entryX=1;entryY=0.5;" target="QLmHziSEHRygGq1WJTkE-40" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="QLmHziSEHRygGq1WJTkE-97" edge="1" parent="QLmHziSEHRygGq1WJTkE-1" source="QLmHziSEHRygGq1WJTkE-35" style="endArrow=open;dashed=1;html=1;strokeColor=#444444;fontSize=11;edgeStyle=orthogonalEdgeStyle;exitX=0;exitY=0.5;entryX=1;entryY=0.5;" target="QLmHziSEHRygGq1WJTkE-40" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="QLmHziSEHRygGq1WJTkE-98" edge="1" parent="QLmHziSEHRygGq1WJTkE-1" source="QLmHziSEHRygGq1WJTkE-6" style="endArrow=open;dashed=1;html=1;strokeColor=#444444;fontSize=11;edgeStyle=orthogonalEdgeStyle;exitX=1;exitY=0.5;entryX=1;entryY=0.5;" target="QLmHziSEHRygGq1WJTkE-5" value="«extend» [임시 비밀번호로 로그인]">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="QLmHziSEHRygGq1WJTkE-99" edge="1" parent="QLmHziSEHRygGq1WJTkE-1" source="QLmHziSEHRygGq1WJTkE-18" style="endArrow=open;dashed=1;html=1;strokeColor=#444444;fontSize=11;edgeStyle=orthogonalEdgeStyle;exitX=1;exitY=0.5;entryX=1;entryY=0.5;" target="QLmHziSEHRygGq1WJTkE-17" value="«extend» [복사]">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="QLmHziSEHRygGq1WJTkE-100" edge="1" parent="QLmHziSEHRygGq1WJTkE-1" source="QLmHziSEHRygGq1WJTkE-32" style="endArrow=open;dashed=1;html=1;strokeColor=#444444;fontSize=11;edgeStyle=orthogonalEdgeStyle;exitX=0;exitY=0.5;entryX=0;entryY=0.5;" target="QLmHziSEHRygGq1WJTkE-31" value="«extend» [신규 등록으로 완료]">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="QLmHziSEHRygGq1WJTkE-101" edge="1" parent="QLmHziSEHRygGq1WJTkE-1" source="QLmHziSEHRygGq1WJTkE-19" style="endArrow=open;dashed=1;html=1;strokeColor=#444444;fontSize=11;edgeStyle=orthogonalEdgeStyle;exitX=1;exitY=0.5;entryX=1;entryY=0.5;" target="QLmHziSEHRygGq1WJTkE-20" value="«include»">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="QLmHziSEHRygGq1WJTkE-102" edge="1" parent="QLmHziSEHRygGq1WJTkE-1" source="QLmHziSEHRygGq1WJTkE-20" style="endArrow=open;dashed=1;html=1;strokeColor=#444444;fontSize=11;edgeStyle=orthogonalEdgeStyle;exitX=1;exitY=0.5;entryX=1;entryY=0.5;" target="QLmHziSEHRygGq1WJTkE-21" value="«include»">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="QLmHziSEHRygGq1WJTkE-103" parent="QLmHziSEHRygGq1WJTkE-1" style="text;html=1;fontStyle=1;align=left;" value="범례 (색 = 기능 분류)" vertex="1">
+          <mxGeometry height="24" width="200" x="1400" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="QLmHziSEHRygGq1WJTkE-104" parent="QLmHziSEHRygGq1WJTkE-1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=11;fillColor=#fff2cc;" value="단어 (WORD)" vertex="1">
+          <mxGeometry height="24" width="160" x="1400" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="QLmHziSEHRygGq1WJTkE-105" parent="QLmHziSEHRygGq1WJTkE-1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=11;fillColor=#dae8fc;" value="사용자 (USER)" vertex="1">
+          <mxGeometry height="24" width="160" x="1400" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="QLmHziSEHRygGq1WJTkE-106" parent="QLmHziSEHRygGq1WJTkE-1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=11;fillColor=#d5e8d4;" value="단어집 (BOOK)" vertex="1">
+          <mxGeometry height="24" width="160" x="1400" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="QLmHziSEHRygGq1WJTkE-107" parent="QLmHziSEHRygGq1WJTkE-1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=11;fillColor=#e1d5e7;" value="단어시험 (TEST)" vertex="1">
+          <mxGeometry height="24" width="160" x="1400" y="140" as="geometry" />
+        </mxCell>
+        <mxCell id="QLmHziSEHRygGq1WJTkE-108" parent="QLmHziSEHRygGq1WJTkE-1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=11;fillColor=#ffe6cc;" value="문의 (INQ)" vertex="1">
+          <mxGeometry height="24" width="160" x="1400" y="170" as="geometry" />
+        </mxCell>
+        <mxCell id="QLmHziSEHRygGq1WJTkE-109" parent="QLmHziSEHRygGq1WJTkE-1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=11;fillColor=#f8cecc;" value="관리자 (ADMIN)" vertex="1">
+          <mxGeometry height="24" width="160" x="1400" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="QLmHziSEHRygGq1WJTkE-110" parent="QLmHziSEHRygGq1WJTkE-1" style="text;html=1;whiteSpace=wrap;align=left;fontSize=11;" value="점선 타원 = 여러 기능이 공통으로 포함하는 처리" vertex="1">
+          <mxGeometry height="40" width="200" x="1400" y="230" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
