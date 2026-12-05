@@ -23,7 +23,7 @@
 | Java | JDK 21 |
 | WAS | Apache Tomcat 11.0 (Jakarta Servlet 6.0) |
 | DB | Oracle Database Free (PDB `FREEPDB1`, 계정 `cws`) |
-| 라이브러리 | ojdbc11, JSTL 3.0 (`WEB-INF/lib` 에 포함) |
+| 라이브러리 | ojdbc11, JSTL 3.0 (`WEB-INF/lib` 에 포함, [라이선스](#포함한-라이브러리의-라이선스)) |
 | IDE | Eclipse (Dynamic Web Project, 인코딩 UTF-8) |
 
 Maven·Gradle 같은 빌드 도구는 쓰지 않습니다.
@@ -141,3 +141,17 @@ WEB-JAVA-Wortschatz
 - [ERD](Wortschatz_ERD.drawio) ([Mermaid 원본](Wortschatz_ERD.mmd.txt))
 - [유스케이스 다이어그램](Wortschatz_UseCase_v6.drawio) · [유스케이스 명세](Wortschatz_UseCase_v6.xlsx)
 - [요구사항 명세 (SRS/FRS)](Wortschatz_SRS_FRS_v6_claude.xlsx)
+
+## 포함한 라이브러리의 라이선스
+
+`Wortschatz/src/main/webapp/WEB-INF/lib` 의 JAR 는 이 프로젝트가 만든 것이 아니며, 각 배포처의 라이선스를 따릅니다.
+세 파일 모두 받은 그대로이며 수정하지 않았습니다.
+
+| 파일 | 버전 · 출처 | 라이선스 |
+|---|---|---|
+| `ojdbc11.jar` | 23.26.1.0.0 · Oracle Database Free 26ai 설치 폴더의 `jdbc\lib` | Oracle Free Use Terms and Conditions ([사본](licenses/Oracle_Free_Use_Terms.txt)) |
+| `jakarta.servlet.jsp.jstl-3.0.1.jar` | Eclipse Foundation (Jakarta Standard Tag Library 구현) | Eclipse Public License 2.0 (JAR 안 `META-INF/LICENSE.md`, `NOTICE.md`) |
+| `jakarta.servlet.jsp.jstl-api-3.0.2.jar` | Eclipse Foundation (Jakarta Standard Tag Library API) | Eclipse Public License 2.0 (JAR 안 `META-INF/LICENSE.md`, `NOTICE.md`) |
+
+Oracle JDBC 드라이버는 약관에 따라 수정하지 않은 상태로 재배포할 수 있으며, 재배포할 때는 약관 사본을 함께 포함해야 합니다.
+새 버전이 필요하면 [Oracle JDBC 다운로드 페이지](https://www.oracle.com/database/technologies/appdev/jdbc-downloads.html)에서 받습니다.
