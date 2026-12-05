@@ -1,0 +1,160 @@
+<mxfile host="app.diagrams.net" modified="2026-11-15T00:00:00.000Z" agent="Mozilla/5.0" version="24.0.0" type="device">
+  <diagram name="Wortschatz 유스케이스" id="wortschatz-uc-1">
+    <mxGraphModel dx="1000" dy="800" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0" background="#ffffff">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="sys" value="독일어 단어장 웹서비스 (Wortschatz)" style="rounded=0;whiteSpace=wrap;html=1;verticalAlign=top;spacingTop=9;fontStyle=1;fillColor=none;strokeColor=#64748b;" vertex="1" parent="1">
+          <mxGeometry x="200" y="20" width="740" height="850" as="geometry" />
+        </mxCell>
+        <mxCell id="actGuest" value="비회원" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;" vertex="1" parent="1">
+          <mxGeometry x="70" y="70" width="30" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="actMember" value="회원" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;" vertex="1" parent="1">
+          <mxGeometry x="70" y="400" width="30" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="uc07" value="UC-07 회원가입" style="ellipse;whiteSpace=wrap;html=1;fillColor=#eff6ff;strokeColor=#475569;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="270" y="60" width="220" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="uc08" value="UC-08 로그인" style="ellipse;whiteSpace=wrap;html=1;fillColor=#eff6ff;strokeColor=#475569;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="270" y="124" width="220" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="uc09" value="UC-09 로그아웃" style="ellipse;whiteSpace=wrap;html=1;fillColor=#eff6ff;strokeColor=#475569;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="270" y="188" width="220" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="uc10" value="UC-10 회원 정보 수정" style="ellipse;whiteSpace=wrap;html=1;fillColor=#eff6ff;strokeColor=#475569;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="270" y="252" width="220" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="uc11" value="UC-11 회원 탈퇴" style="ellipse;whiteSpace=wrap;html=1;fillColor=#eff6ff;strokeColor=#475569;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="270" y="316" width="220" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="uc02" value="UC-02 단어 상세 조회" style="ellipse;whiteSpace=wrap;html=1;fillColor=#eff6ff;strokeColor=#475569;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="270" y="556" width="220" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="uc01" value="UC-01 내 단어 목록 조회" style="ellipse;whiteSpace=wrap;html=1;fillColor=#eff6ff;strokeColor=#475569;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="270" y="444" width="220" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="uc06" value="UC-06 단어 검색" style="ellipse;whiteSpace=wrap;html=1;fillColor=#eff6ff;strokeColor=#475569;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="270" y="508" width="220" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="uc03" value="UC-03 단어 등록" style="ellipse;whiteSpace=wrap;html=1;fillColor=#eff6ff;strokeColor=#475569;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="270" y="618" width="220" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="uc04" value="UC-04 단어 수정" style="ellipse;whiteSpace=wrap;html=1;fillColor=#eff6ff;strokeColor=#475569;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="270" y="680" width="220" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="uc05" value="UC-05 단어 삭제" style="ellipse;whiteSpace=wrap;html=1;fillColor=#eff6ff;strokeColor=#475569;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="270" y="742" width="220" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="e1" style="endArrow=none;html=1;" edge="1" parent="1" source="actGuest" target="uc07">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="0" y="0" as="sourcePoint" />
+            <mxPoint x="50" y="50" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e2" style="endArrow=none;html=1;" edge="1" parent="1" source="actMember" target="uc08">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="0" y="0" as="sourcePoint" />
+            <mxPoint x="50" y="50" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e3" style="endArrow=none;html=1;" edge="1" parent="1" source="actMember" target="uc09">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="0" y="0" as="sourcePoint" />
+            <mxPoint x="50" y="50" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e4" style="endArrow=none;html=1;" edge="1" parent="1" source="actMember" target="uc10">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="0" y="0" as="sourcePoint" />
+            <mxPoint x="50" y="50" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e5" style="endArrow=none;html=1;" edge="1" parent="1" source="actMember" target="uc11">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="0" y="0" as="sourcePoint" />
+            <mxPoint x="50" y="50" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e6" style="endArrow=none;html=1;" edge="1" parent="1" source="actMember" target="uc02">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="0" y="0" as="sourcePoint" />
+            <mxPoint x="50" y="50" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e7" style="endArrow=none;html=1;" edge="1" parent="1" source="actMember" target="uc01">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="0" y="0" as="sourcePoint" />
+            <mxPoint x="50" y="50" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e8" style="endArrow=none;html=1;" edge="1" parent="1" source="actMember" target="uc06">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="0" y="0" as="sourcePoint" />
+            <mxPoint x="50" y="50" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e9" style="endArrow=none;html=1;" edge="1" parent="1" source="actMember" target="uc03">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="0" y="0" as="sourcePoint" />
+            <mxPoint x="50" y="50" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e10" style="endArrow=none;html=1;" edge="1" parent="1" source="actMember" target="uc04">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="0" y="0" as="sourcePoint" />
+            <mxPoint x="50" y="50" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e11" style="endArrow=none;html=1;" edge="1" parent="1" source="actMember" target="uc05">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="0" y="0" as="sourcePoint" />
+            <mxPoint x="50" y="50" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="x2" value="«extend» [검색어 입력]" style="endArrow=open;endFill=0;dashed=1;html=1;exitX=0.5;exitY=0;entryX=0.5;entryY=1;labelBackgroundColor=#ffffff;fontSize=11;" edge="1" parent="1" source="uc06" target="uc01">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="0" y="0" as="sourcePoint" />
+            <mxPoint x="50" y="50" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="password" value="현재 비밀번호 확인" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#64748b;" vertex="1" parent="1">
+          <mxGeometry x="670" y="272" width="200" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="owner" value="단어 소유권 확인" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#64748b;" vertex="1" parent="1">
+          <mxGeometry x="670" y="607" width="200" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="validate" value="단어·뜻 필수값 검증" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#64748b;" vertex="1" parent="1">
+          <mxGeometry x="670" y="702" width="200" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="uc10-password" value="«include»" source="uc10" target="password" style="dashed=1;endArrow=open;endFill=0;html=1;exitX=1;exitY=0.5;entryX=0;entryY=0.5;labelBackgroundColor=#ffffff;fontSize=11;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="uc11-password" value="«include»" source="uc11" target="password" style="dashed=1;endArrow=open;endFill=0;html=1;exitX=1;exitY=0.5;entryX=0;entryY=0.5;labelBackgroundColor=#ffffff;fontSize=11;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="uc02-owner" value="«include»" source="uc02" target="owner" style="dashed=1;endArrow=open;endFill=0;html=1;exitX=1;exitY=0.5;entryX=0;entryY=0.5;labelBackgroundColor=#ffffff;fontSize=11;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="uc04-owner" value="«include»" source="uc04" target="owner" style="dashed=1;endArrow=open;endFill=0;html=1;exitX=1;exitY=0.5;entryX=0;entryY=0.5;labelBackgroundColor=#ffffff;fontSize=11;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="uc05-owner" value="«include»" source="uc05" target="owner" style="dashed=1;endArrow=open;endFill=0;html=1;exitX=1;exitY=0.5;entryX=0;entryY=0.5;labelBackgroundColor=#ffffff;fontSize=11;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="uc03-validate" value="«include»" source="uc03" target="validate" style="dashed=1;endArrow=open;endFill=0;html=1;exitX=1;exitY=0.5;entryX=0;entryY=0.5;labelBackgroundColor=#ffffff;fontSize=11;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="uc04-validate" value="«include»" source="uc04" target="validate" style="dashed=1;endArrow=open;endFill=0;html=1;exitX=1;exitY=0.5;entryX=0;entryY=0.5;labelBackgroundColor=#ffffff;fontSize=11;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="auth" value="선행조건 (SYS-003)&lt;br&gt;UC-01~06, UC-09~11은 로그인 상태에서 실행한다." style="shape=note;whiteSpace=wrap;html=1;size=14;fillColor=#fff2cc;strokeColor=#d6b656;spacing=8;" vertex="1" parent="1">
+          <mxGeometry x="620" y="80" width="270" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="withdrawal" value="탈퇴가 확정되면 계정과 등록 단어를 삭제하고 세션을 종료한다." style="shape=note;whiteSpace=wrap;html=1;size=14;fillColor=#fff2cc;strokeColor=#d6b656;spacing=8;" vertex="1" parent="1">
+          <mxGeometry x="625" y="350" width="260" height="63" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

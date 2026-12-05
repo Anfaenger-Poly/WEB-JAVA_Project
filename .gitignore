@@ -1,0 +1,13 @@
+# Eclipse 빌드 결과
+build/
+bin/
+*.class
+
+# draw.io 자동 백업
+*.bkp
+.$*
+
+# OS
+Thumbs.db
+desktop.ini
+.DS_Store
