@@ -132,7 +132,7 @@ WEB-JAVA-Wortschatz
 │  │  └─ util                     DB 연결, 트랜잭션, 암호화, CSV 파서 등
 │  ├─ src/main/webapp             JSP, CSS, 설정, 라이브러리
 │  └─ 프로젝트URI정보.txt          URI · Controller · 권한 목록
-└─ weitere                        설계 문서와 부가 자료
+└─ docs                           설계 문서와 부가 자료
 ```
 
 ## 관련 문서
