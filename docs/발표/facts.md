@@ -28,7 +28,7 @@
 | 항목 | 값 | 확인 방법 |
 |---|---|---|
 | Java 파일 | 112 | `find Wortschatz/src/main/java -name '*.java'` |
-| 컨트롤러 | 52 | `find .../controller -name '*Controller.java'` |
+| 컨트롤러 | 50 (요청을 처리하는 클래스. controller 패키지 파일은 Controller 인터페이스·BaseController 포함 52) | controller 패키지에서 `implements Controller` 또는 `extends BaseController` 인 클래스 51 − BaseController 1 |
 | JSP | 37 (+ 공통 조각 jspf 2) | `find Wortschatz/src/main/webapp -name '*.jsp'` |
 | URI | 59개 (GET 31 · POST 28) | HandlerMapping.java `get(`/`post(` |
 | URI 권한 | 비회원 8 · 회원 35 · 관리자 16 | HandlerMapping.java `Access.*` 집계 |

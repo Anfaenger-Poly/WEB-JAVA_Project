@@ -23,13 +23,13 @@
 - 프레임워크 : 사용하지 않음 (Spring 없이 Servlet·JSP·JDBC), 빌드 도구 없음
 
 **분석·설계**
-- 요구사항 명세 : v1 → v6 까지 6번 고침
+- 요구사항 명세 : v1 → v6 (6개 버전)
 - 요구사항 43개 = 기능 33 (USER 6 · WORD 2 · BOOK 8 · TEST 5 · INQ 3 · ADMIN 9) + 비기능 10 (DATA 7 · SYS 3)
 - 유스케이스 33개 (UC-01 ~ UC-33), 액터 3 : 비회원 · 회원 · 관리자
 - DB 테이블 12개 : MEMBER, WORD, WORDBOOK, WORDBOOK_WORD, TEST, TEST_QUESTION, WRONG_WORD, INQUIRY, PWD_INQUIRY, AUDIT_LOG, LOGIN_LOCK, SOURCE_LIMIT / 시퀀스 8 · 인덱스 18
 
 **구현 규모**
-- Java 파일 112 · 컨트롤러 52 · JSP 37 (+ 공통 조각 jspf 2)
+- Java 파일 112 · 컨트롤러 50 · JSP 37 (+ 공통 조각 jspf 2)
 - URI 59개 (GET 31 · POST 28), 권한별 : 비회원 8 · 회원 35 · 관리자 16
 
 **구조 (MVC)**
