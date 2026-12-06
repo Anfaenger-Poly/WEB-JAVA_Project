@@ -87,10 +87,10 @@ Tisch,명사,"탁자, 책상","der, -e",Das Buch liegt auf dem Tisch.
 | 파일 | 단어 수 |
 |---|---|
 | [sample_words.csv](../Wortschatz/sql/sample_words.csv) | 소량의 시험용 샘플 |
-| [wortschatz_A1.csv](wortschatz_A1.csv) | 100 |
-| [wortschatz_A2.csv](wortschatz_A2.csv) | 100 |
-| [wortschatz_B1.csv](wortschatz_B1.csv) | 100 |
-| [wortschatz_B2.csv](wortschatz_B2.csv) | 100 |
+| [wortschatz_A1.csv](wortschatz_A1.csv) | 200 |
+| [wortschatz_A2.csv](wortschatz_A2.csv) | 200 |
+| [wortschatz_B1.csv](wortschatz_B1.csv) | 200 |
+| [wortschatz_B2.csv](wortschatz_B2.csv) | 200 |
 
 ## 동작 규칙
 

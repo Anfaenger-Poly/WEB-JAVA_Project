@@ -39,6 +39,46 @@ Kurs,명사,"강좌, 수업","der, -e",Ich besuche einen Kurs an der Volkshochsc
 Sprache,명사,"언어, 말","die, -n",Wie viele Sprachen sprichst du?
 Unfall,명사,사고,"der, ¨-e",Es gab einen Unfall auf der Autobahn.
 Verspätung,명사,"지연, 늦음","die, -en",Der Zug hat zehn Minuten Verspätung.
+Gesundheit,명사,건강,"die, (복수 없음)",Sport ist gut für die Gesundheit.
+Krankheit,명사,"병, 질병","die, -en",Er hat eine schwere Krankheit.
+Schmerz,명사,통증,"der, -en",Ich habe Schmerzen im Bein.
+Rücken,명사,등,"der, -",Mein Rücken tut weh.
+Zahn,명사,"이, 치아","der, ¨-e",Ich putze mir zweimal am Tag die Zähne.
+Fieber,명사,열,"das, (복수 없음)",Das Kind hat hohes Fieber.
+Erkältung,명사,감기,"die, -en",Ich habe eine Erkältung.
+Wohnzimmer,명사,거실,"das, -",Wir sitzen im Wohnzimmer.
+Schlafzimmer,명사,침실,"das, -",Das Schlafzimmer ist sehr ruhig.
+Kühlschrank,명사,냉장고,"der, ¨-e",Die Milch steht im Kühlschrank.
+Heizung,명사,"난방, 난방기","die, -en",Die Heizung funktioniert nicht.
+Vermieter,명사,집주인 (남),"der, -",Der Vermieter wohnt im Erdgeschoss.
+Umzug,명사,이사,"der, ¨-e",Der Umzug ist am Samstag.
+Ausflug,명사,"소풍, 나들이","der, ¨-e",Am Sonntag machen wir einen Ausflug.
+Ferien,명사,"방학, 휴가","die, (복수형만)",In den Ferien fahren wir ans Meer.
+Meer,명사,바다,"das, -e",Das Meer ist heute ruhig.
+Berg,명사,산,"der, -e",Der Berg ist über 2000 Meter hoch.
+See,명사,호수,"der, -n",Im Sommer schwimmen wir im See.
+Wald,명사,숲,"der, ¨-er",Wir gehen im Wald spazieren.
+Hobby,명사,취미,"das, -s",Mein Hobby ist Fotografieren.
+Mannschaft,명사,팀,"die, -en",Unsere Mannschaft hat gewonnen.
+Spiel,명사,"경기, 놀이","das, -e",Das Spiel beginnt um drei Uhr.
+Konzert,명사,"콘서트, 연주회","das, -e",Wir gehen heute Abend ins Konzert.
+Eintritt,명사,"입장, 입장료","der, (복수 없음)",Der Eintritt ist frei.
+Angebot,명사,"제공, 할인 상품","das, -e",Die Äpfel sind heute im Angebot.
+Kasse,명사,계산대,"die, -n",Bitte zahlen Sie an der Kasse.
+Größe,명사,"크기, 치수","die, -n",Welche Größe haben Sie?
+Quittung,명사,영수증,"die, -en",Kann ich bitte eine Quittung haben?
+Konto,명사,계좌,"das, Konten",Ich möchte ein Konto eröffnen.
+Formular,명사,"서식, 신청서","das, -e",Bitte füllen Sie das Formular aus.
+Unterschrift,명사,서명,"die, -en",Hier fehlt noch Ihre Unterschrift.
+Ausland,명사,외국,"das, (복수 없음)",Sie arbeitet ein Jahr im Ausland.
+Grenze,명사,"국경, 경계","die, -n",Wir fahren über die Grenze nach Österreich.
+Haltestelle,명사,정류장,"die, -n",Die Haltestelle ist direkt vor dem Haus.
+Ampel,명사,신호등,"die, -n",Die Ampel ist rot.
+Kreuzung,명사,교차로,"die, -en",An der Kreuzung gehen Sie links.
+Stau,명사,교통 체증,"der, -s",Auf der Autobahn ist Stau.
+Führerschein,명사,운전면허증,"der, -e",Ich mache gerade den Führerschein.
+Feier,명사,"파티, 축하 행사","die, -n",Die Feier war sehr schön.
+Wäsche,명사,"빨래, 세탁물","die, (복수 없음)",Die Wäsche ist noch nass.
 besuchen,동사,"방문하다, 다니다","besuchte, hat besucht",Am Sonntag besuche ich meine Oma.
 einladen,동사,초대하다,"lädt ein, lud ein, hat eingeladen",Ich lade dich zum Essen ein.
 anrufen,동사,전화하다,"rief an, hat angerufen",Ich rufe dich heute Abend an.
@@ -73,6 +113,40 @@ wissen,동사,알다,"weiß, wusste, hat gewusst",Ich weiß die Antwort nicht.
 benutzen,동사,사용하다,"benutzte, hat benutzt",Darf ich dein Telefon benutzen?
 üben,동사,연습하다,"übte, hat geübt",Ich übe jeden Tag Deutsch.
 ändern,동사,"바꾸다, 변경하다","änderte, hat geändert",Wir ändern den Termin.
+umziehen,동사,이사하다,"zog um, ist umgezogen",Wir ziehen nächsten Monat um.
+vorbereiten,동사,준비하다,"bereitete vor, hat vorbereitet",Ich bereite das Essen vor.
+ausfüllen,동사,(서식을) 기입하다,"füllte aus, hat ausgefüllt",Ich fülle den Antrag aus.
+unterschreiben,동사,서명하다,"unterschrieb, hat unterschrieben",Bitte unterschreiben Sie hier.
+wandern,동사,"하이킹하다, 도보 여행하다","wanderte, ist gewandert",Am Wochenende wandern wir in den Bergen.
+sich ausruhen,동사,쉬다,"ruhte sich aus, hat sich ausgeruht",Nach der Arbeit ruhe ich mich aus.
+sich beeilen,동사,서두르다,"beeilte sich, hat sich beeilt","Beeil dich, der Zug kommt!"
+sich fühlen,동사,"(기분이) ~하다, 느끼다","fühlte sich, hat sich gefühlt",Ich fühle mich heute nicht gut.
+feiern,동사,"축하하다, 파티를 하다","feierte, hat gefeiert",Wir feiern seinen Geburtstag.
+gratulieren,동사,축하하다 (+ Dat.),"gratulierte, hat gratuliert",Ich gratuliere dir zum Geburtstag.
+schenken,동사,선물하다,"schenkte, hat geschenkt",Was schenkst du deiner Mutter?
+danken,동사,감사하다 (+ Dat.),"dankte, hat gedankt",Ich danke Ihnen für die Hilfe.
+sich entschuldigen,동사,사과하다 (für),"entschuldigte sich, hat sich entschuldigt",Er entschuldigt sich für die Verspätung.
+kennenlernen,동사,알게 되다,"lernte kennen, hat kennengelernt",Wir haben uns im Urlaub kennengelernt.
+verlieren,동사,"잃다, 지다","verlor, hat verloren",Ich habe meinen Schlüssel verloren.
+gewinnen,동사,"이기다, 얻다","gewann, hat gewonnen",Wer hat das Spiel gewonnen?
+tauschen,동사,교환하다,"tauschte, hat getauscht",Kann ich die Hose tauschen?
+anprobieren,동사,입어 보다,"probierte an, hat anprobiert",Darf ich die Jacke anprobieren?
+zurückgeben,동사,돌려주다,"gibt zurück, gab zurück, hat zurückgegeben",Ich gebe dir das Buch morgen zurück.
+leihen,동사,"빌려주다, 빌리다","lieh, hat geliehen",Kannst du mir dein Fahrrad leihen?
+parken,동사,주차하다,"parkte, hat geparkt",Hier darf man nicht parken.
+halten,동사,"멈추다, 잡다","hält, hielt, hat gehalten",Der Bus hält vor der Schule.
+abbiegen,동사,(방향을) 꺾다,"bog ab, ist abgebogen",An der Ampel biegen Sie rechts ab.
+überqueren,동사,건너다,"überquerte, hat überquert",Wir überqueren die Straße.
+sich verletzen,동사,다치다,"verletzte sich, hat sich verletzt",Er hat sich beim Fußball verletzt.
+wehtun,동사,아프다,"tat weh, hat wehgetan",Mein Arm tut weh.
+untersuchen,동사,"진찰하다, 조사하다","untersuchte, hat untersucht",Der Arzt untersucht den Patienten.
+sparen,동사,"절약하다, 저축하다","sparte, hat gespart",Ich spare für ein neues Auto.
+überweisen,동사,송금하다,"überwies, hat überwiesen",Ich überweise die Miete am Monatsanfang.
+ausgeben,동사,(돈을) 쓰다,"gibt aus, gab aus, hat ausgegeben",Er gibt viel Geld für Kleidung aus.
+funktionieren,동사,작동하다,"funktionierte, hat funktioniert",Der Computer funktioniert nicht.
+reparieren,동사,수리하다,"reparierte, hat repariert",Der Mechaniker repariert das Auto.
+sich anmelden,동사,"등록하다, 신청하다 (für)","meldete sich an, hat sich angemeldet",Ich melde mich für den Kurs an.
+bitten,동사,부탁하다 (um),"bat, hat gebeten",Ich bitte dich um Hilfe.
 bequem,형용사,편안한,"bequemer, am bequemsten",Das Sofa ist sehr bequem.
 gesund,형용사,건강한,"gesünder, am gesündesten",Obst ist gesund.
 krank,형용사,아픈,"kränker, am kränksten",Ich bin seit Montag krank.
@@ -85,6 +159,18 @@ schwer,형용사,"어려운, 무거운","schwerer, am schwersten",Der Koffer ist
 ruhig,형용사,"조용한, 차분한","ruhiger, am ruhigsten",Die Wohnung liegt an einer ruhigen Straße.
 sauber,형용사,깨끗한,"sauberer, am saubersten",Das Zimmer ist sauber.
 pünktlich,형용사,시간을 잘 지키는,"pünktlicher, am pünktlichsten",Der Zug ist heute pünktlich.
+schmutzig,형용사,더러운,"schmutziger, am schmutzigsten",Die Schuhe sind schmutzig.
+nass,형용사,젖은,"nasser, am nassesten",Meine Haare sind noch nass.
+trocken,형용사,"마른, 건조한","trockener, am trockensten",Die Luft ist sehr trocken.
+hell,형용사,밝은,"heller, am hellsten",Das Zimmer ist hell.
+dunkel,형용사,어두운,"dunkler, am dunkelsten",Im Winter wird es früh dunkel.
+traurig,형용사,슬픈,"trauriger, am traurigsten",Der Film war sehr traurig.
+nervös,형용사,"긴장한, 초조한","nervöser, am nervösesten",Vor der Prüfung bin ich nervös.
+hungrig,형용사,배고픈,"hungriger, am hungrigsten",Nach dem Sport bin ich hungrig.
+durstig,형용사,목마른,"durstiger, am durstigsten",Ich bin durstig.
+gemütlich,형용사,"아늑한, 편안한","gemütlicher, am gemütlichsten",Das Café ist sehr gemütlich.
+kaputt,형용사,"고장 난, 망가진",,Mein Handy ist kaputt.
+fremd,형용사,"낯선, 외국의","fremder, am fremdesten",Ich bin hier fremd.
 manchmal,부사,가끔,,Manchmal gehe ich zu Fuß zur Arbeit.
 meistens,부사,대개,,Meistens stehe ich früh auf.
 vielleicht,부사,아마도,,Vielleicht komme ich morgen.
@@ -93,9 +179,23 @@ deshalb,부사,"그래서, 그 때문에",,"Ich bin krank, deshalb bleibe ich zu
 zuerst,부사,"먼저, 우선",,"Zuerst esse ich, dann gehe ich einkaufen."
 danach,부사,"그 후에, 그다음에",,Ich arbeite und danach gehe ich schwimmen.
 leider,부사,"유감스럽게도, 아쉽게도",,Leider habe ich keine Zeit.
+bereits,부사,이미,,Der Zug ist bereits abgefahren.
+endlich,부사,"마침내, 드디어",,Endlich ist der Sommer da.
+sofort,부사,즉시,,Komm bitte sofort!
+später,부사,나중에,,Ich rufe dich später an.
+unterwegs,부사,"도중에, 이동 중에",,Ich bin gerade unterwegs.
+draußen,부사,밖에,,Die Kinder spielen draußen.
+drinnen,부사,안에,,Bei Regen bleiben wir drinnen.
+ziemlich,부사,"꽤, 상당히",,Es ist heute ziemlich kalt.
 weil,기타,~ 때문에 (접속사),부문장: 동사가 문장 끝,"Ich bleibe zu Hause, weil ich krank bin."
 dass,기타,~라는 것 (접속사),부문장: 동사가 문장 끝,"Ich glaube, dass er recht hat."
 wenn,기타,"~할 때, 만약 ~라면 (접속사)",부문장: 동사가 문장 끝,"Wenn es regnet, bleibe ich zu Hause."
 obwohl,기타,~임에도 불구하고 (접속사),부문장: 동사가 문장 끝,"Er geht arbeiten, obwohl er krank ist."
 nach,기타,"~ 후에, ~(으)로",+ Dat.,Nach dem Essen trinke ich einen Kaffee.
 seit,기타,~ 이래로,+ Dat.,Ich wohne seit zwei Jahren hier.
+während,기타,~동안,+ Gen.,Während des Essens sprechen wir nicht.
+wegen,기타,~때문에,+ Gen.,Wegen des Regens bleiben wir zu Hause.
+trotz,기타,~에도 불구하고,+ Gen.,Trotz des Regens gehen wir spazieren.
+bis,기타,~까지,+ Akk.,Ich arbeite bis fünf Uhr.
+als,기타,~했을 때 (과거의 한 번),부문장: 동사가 문장 끝,"Als ich klein war, wohnten wir in Hamburg."
+ob,기타,~인지 (아닌지),부문장: 동사가 문장 끝,"Ich weiß nicht, ob er kommt."
