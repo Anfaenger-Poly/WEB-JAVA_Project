@@ -22,3 +22,6 @@ Servers/
 Thumbs.db
 desktop.ini
 .DS_Store
+
+# 작업 기록 (superpowers)
+.superpowers/
