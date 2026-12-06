@@ -25,3 +25,6 @@ desktop.ini
 
 # 작업 기록 (superpowers)
 .superpowers/
+
+# 발표 자료 (로컬에만 둠)
+docs/발표/
