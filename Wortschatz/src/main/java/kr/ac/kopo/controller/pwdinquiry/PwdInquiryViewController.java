@@ -31,7 +31,7 @@ public class PwdInquiryViewController extends BaseController {
 		}
 		if (temp == null) {
 			return error(request, "임시 비밀번호를 볼 수 없습니다. (이미 확인했거나, 만료·폐기되었거나, 보기 권한이 만료됨) "
-					+ "값을 받지 못했다면 비밀번호 문의를 다시 접수해 주세요.");
+					+ "답변을 다시 조회해 한 번 더 시도해 주세요. 그래도 볼 수 없으면 비밀번호 문의를 다시 접수해 주세요.");
 		}
 		request.setAttribute("tempPassword", temp);
 		return VIEW + "/pwdinquiry/view.jsp";
